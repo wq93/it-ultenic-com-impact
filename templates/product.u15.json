@@ -36,6 +36,23 @@
             "show_taxes_notice": false
           }
         },
+        "klarna_on_site_messaging_app_block_7dmPjh": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "paypal_payments_studio_paypal_messaging_Ugb6wW": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-messaging/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "font_size": 14,
+            "letter_spacing": 0
+          }
+        },
         "liquid_JkJiA7": {
           "type": "liquid",
           "disabled": true,
@@ -116,6 +133,18 @@
             "payment_button_text_color": ""
           }
         },
+        "paypal_payments_studio_paypal_product_button_MFAaqV": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-product-button/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "hide_button": false,
+            "button_color": "default",
+            "button_shape": "default",
+            "font_size": 14,
+            "letter_spacing": 0,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
         "associated_products_VaCJ47": {
           "type": "associated_products",
           "settings": {
@@ -127,7 +156,7 @@
           }
         },
         "boostly_product_page_enhancer_benifit_boxes_G6b9L9": {
-          "type": "shopify://apps/boostly-product-page-enhancer/blocks/benifit_boxes/340aca85-c061-4ab2-945c-2ce6536f27cc",
+          "type": "shopify://apps/boostly/blocks/benifit_boxes/340aca85-c061-4ab2-945c-2ce6536f27cc",
           "settings": {
             "first_benefit": "Consegna gratuita",
             "first_benefit_icon": "truck",
@@ -152,6 +181,8 @@
         "badges",
         "judge_me_reviews_preview_badge_DbyMng",
         "price",
+        "klarna_on_site_messaging_app_block_7dmPjh",
+        "paypal_payments_studio_paypal_messaging_Ugb6wW",
         "liquid_JkJiA7",
         "rating",
         "payment_terms",
@@ -163,6 +194,7 @@
         "variant_picker",
         "countdown_timer_essential_app_block_X3GPdh",
         "buy_buttons",
+        "paypal_payments_studio_paypal_product_button_MFAaqV",
         "associated_products_VaCJ47",
         "boostly_product_page_enhancer_benifit_boxes_G6b9L9"
       ],
@@ -249,6 +281,7 @@
       ],
       "disabled": true,
       "settings": {
+        "navigation_name": "",
         "full_width": false,
         "block_size": "small",
         "subheading": "",
@@ -294,6 +327,7 @@
       ],
       "disabled": true,
       "settings": {
+        "navigation_name": "",
         "full_width": true,
         "allow_transparent_header": true,
         "show_initial_transition": false,
@@ -337,6 +371,7 @@
       ],
       "disabled": true,
       "settings": {
+        "navigation_name": "",
         "full_width": true,
         "allow_transparent_header": true,
         "show_initial_transition": false,
@@ -380,6 +415,7 @@
       ],
       "disabled": true,
       "settings": {
+        "navigation_name": "",
         "full_width": true,
         "allow_transparent_header": true,
         "show_initial_transition": false,
@@ -405,6 +441,7 @@
       ],
       "name": "Video",
       "settings": {
+        "navigation_name": "",
         "full_width": false,
         "allow_transparent_header": false,
         "autoplay": false,
@@ -954,6 +991,7 @@
         "row_jgiKiD"
       ],
       "settings": {
+        "navigation_name": "",
         "full_width": true,
         "subheading": "",
         "title": "Specifiche prodotto",
@@ -982,6 +1020,7 @@
         "item_G7gBTc": {
           "type": "item",
           "settings": {
+            "show_controls": false,
             "column_size": "3",
             "title": "Assistenza professionale",
             "heading_tag": "h4",
@@ -994,6 +1033,7 @@
         "item_AVDFmH": {
           "type": "item",
           "settings": {
+            "show_controls": false,
             "column_size": "3",
             "title": "Caratteristica speciale",
             "heading_tag": "h4",
@@ -1006,6 +1046,7 @@
         "item_eJFxpk": {
           "type": "item",
           "settings": {
+            "show_controls": false,
             "column_size": "3",
             "title": "Manuale d'uso",
             "heading_tag": "h4",
@@ -1037,6 +1078,7 @@
     "featured_collection_xfjwV6": {
       "type": "featured-collection",
       "settings": {
+        "navigation_name": "",
         "collection": "accessori-u15",
         "products": [],
         "full_width": true,
@@ -1070,6 +1112,9 @@
             "r_wapper": "",
             "r_max_width": 1920,
             "r_padding_block": 0,
+            "layout": "",
+            "layout_tablet": "",
+            "layout_mobile": "",
             "one_col_on_mobile": false,
             "hide_write_review_from": false,
             "hide_title_image_form": false
@@ -1079,7 +1124,9 @@
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
             "review_data": "sample_data",
-            "max_width": 1200
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
           }
         }
       },

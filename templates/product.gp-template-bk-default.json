@@ -22,6 +22,12 @@
             "heading_tag": "h2"
           }
         },
+        "text_QHEgPg": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>L'aspirapolvere lavapavimenti senza fili </strong>intelligente con <strong>design reclinabile a 180°</strong> per pulire facilmente sotto i mobili bassi. <strong>Aspira e lava in una sola passata</strong>, offrendo una pulizia profonda e versatile per tutti i pavimenti duri.</p>"
+          }
+        },
         "badges": {
           "type": "badges",
           "settings": {}
@@ -84,11 +90,22 @@
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "disabled": true,
           "settings": {}
+        },
+        "klarna_on_site_messaging_app_block_AayN6Y": {
+          "type": "shopify://apps/klarna-promotional-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "top-strip-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
         }
       },
       "block_order": [
         "vendor",
         "title",
+        "text_QHEgPg",
         "badges",
         "price",
         "rating",
@@ -98,7 +115,8 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
-        "judge_me_reviews_preview_badge_7BkEMc"
+        "judge_me_reviews_preview_badge_7BkEMc",
+        "klarna_on_site_messaging_app_block_AayN6Y"
       ],
       "settings": {
         "full_width": true,
@@ -118,19 +136,30 @@
         "input_text_color": ""
       }
     },
-    "related-products": {
-      "type": "related-products",
+    "featured_collection_H6fb9U": {
+      "type": "featured-collection",
+      "name": "Featured collection",
       "settings": {
-        "recommendations_count": 10,
-        "products": [],
+        "navigation_name": "",
+        "collection": "",
+        "products": [
+          "ultenic-u18-powerpro-aspirapolvere-senza-fili",
+          "ultenic-u20-aspirapolvere-senza-fili",
+          "ultenic-ac1-elite-lavapavimenti-senza-fili",
+          "ultenic-pooleco-s1-skimmer-per-piscina-robotico-solare",
+          "ultenic-t20-pro"
+        ],
         "full_width": true,
-        "stack_products": false,
-        "show_progress_bar": true,
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_count": 5,
         "products_per_row_mobile": "2",
         "products_per_row_desktop": 5,
         "subheading": "",
-        "title": "Spesso acquistati insieme",
-        "content": "",
+        "title": "Aggiorna al Nuovo Modello",
+        "content": "<h4>Scopri l'innovazione e l'efficienza di ultima generazione.</h4>",
+        "link_url": "",
+        "link_text": "View all",
         "background": "",
         "background_gradient": "",
         "text_color": "",
@@ -145,7 +174,12 @@
       "blocks": {
         "judge_me_reviews_review_widget_tqHL4C": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {}
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
         }
       },
       "block_order": [
@@ -164,7 +198,7 @@
   },
   "order": [
     "main",
-    "related-products",
+    "featured_collection_H6fb9U",
     "17478106246ce8ac34"
   ]
 }

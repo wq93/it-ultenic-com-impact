@@ -153,14 +153,23 @@
 
             // Append a tab button for Judge.me reviews if the widget title exists
             const appendJudgemeTab = () => {
-              if (newTargetEle.querySelector('[data-scroll-target="#judgeme_product_reviews"]')) return;
+              const existingBtn = newTargetEle.querySelector('[data-scroll-target="#judgeme_product_reviews"]');
+              if (existingBtn) return;
+              
               const titleEl = document.querySelector('#judgeme_product_reviews .jdgm-rev-widg__title');
               if (!titleEl) return;
+              
               const reviewBtn = document.createElement('div');
               reviewBtn.className = 'common-tabbar-item';
               reviewBtn.dataset.scrollTarget = '#judgeme_product_reviews';
               reviewBtn.innerHTML = titleEl.innerHTML;
               newTargetEle.appendChild(reviewBtn);
+
+              // Observe titleEl for text changes (e.g. translation)
+              const titleObserver = new MutationObserver(() => {
+                reviewBtn.innerHTML = titleEl.innerHTML;
+              });
+              titleObserver.observe(titleEl, { childList: true, characterData: true, subtree: true });
             };
 
             appendJudgemeTab();

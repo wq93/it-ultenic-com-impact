@@ -14,6 +14,13 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "message_HWrCge": {
+          "type": "message",
+          "settings": {
+            "text": "⭐🎄Al via le Promo Natale — scopri bundle e offerte speciali per le feste.",
+            "url": "shopify://pages/christmas-26"
+          }
+        },
         "country_selector_8D4bTh": {
           "type": "country_selector",
           "settings": {
@@ -38,6 +45,7 @@
         }
       },
       "block_order": [
+        "message_HWrCge",
         "country_selector_8D4bTh",
         "message",
         "message_jg8y6w"

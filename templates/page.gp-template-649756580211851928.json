@@ -1,0 +1,232 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_649756580278960792": {
+      "settings": {
+        "checksum": "4aa1e732a186b76d876ccf85b75a04038e9de0b2fcd729fb4ef133e9ac9b25d2_1_1_1_0__1",
+        "gg1DcclTdRc_text": "<p><s>€549,99</s></p>",
+        "gg1eI_G5xDf_errorMessage": "Cannot add product to cart",
+        "gg1eI_G5xDf_label": "<span style=\"background-color:rgba(0,0,0,0);color:#FFFFFF;\"><strong>Acquista ora</strong></span>",
+        "gg1eI_G5xDf_outOfStockLabel": "Out of stock",
+        "gg1eI_G5xDf_successMessage": "Add product to cart successfully",
+        "gg1eI_G5xDf_unavailableLabel": "Unavailable",
+        "gg1eI_G5xDf_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gg1llqSoRlM_clickedLabel": "Copied!",
+        "gg1llqSoRlM_defaultLabel": "Copia",
+        "gg56WQ2HzHs_errorMessage": "Cannot add product to cart",
+        "gg56WQ2HzHs_label": "<span style=\"background-color:rgba(0,0,0,0);color:#FFFFFF;\"><strong>Acquista ora</strong></span>",
+        "gg56WQ2HzHs_outOfStockLabel": "Out of stock",
+        "gg56WQ2HzHs_successMessage": "Add product to cart successfully",
+        "gg56WQ2HzHs_unavailableLabel": "Unavailable",
+        "gg56WQ2HzHs_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gg60UQKfr0h_text": "<p>€359,99</p>",
+        "ggEkLhTtTbA_text": "<p>€119,99</p>",
+        "ggFS1XFR_N__text": "<p><span style=\"font-size:11px;\">Save 30% &nbsp;</span></p><p><span style=\"font-size:11px;\">Code:XMAS60</span></p>",
+        "ggFStcbasPL_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/EU_AC1TF.jpg",
+        "ggIM-PxwQKe_text": "<p><span style=\"font-size:10px;\">Save 41% &nbsp;</span></p><p><span style=\"font-size:10px;\">Code:</span><span style=\"font-size:11px;\">XMAS</span><span style=\"font-size:10px;\">110</span></p>",
+        "ggIT3raRIwH_text": "Scopri i nostri bestseller",
+        "ggJZmB5MLU0_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/EU_U18.jpg",
+        "ggJwstcXd1S_text": "<p>€138,99</p>",
+        "ggNCCl8Tq9M_text": "<p><s>€199,99</s></p>",
+        "ggOZhZ0HqSR_text": "<p><span style=\"font-size:10px;\">Save 43% &nbsp;</span></p><p><span style=\"font-size:10px;\">Code:</span><span style=\"font-size:11px;\">XMAS</span><span style=\"font-size:10px;\">190</span></p>",
+        "ggPRJY2XeN2_text": "<p><s>€199,99</s></p>",
+        "ggPX60BMvSp_text": "<p><s>€269,99</s></p>",
+        "ggQ95FtWoM2_clickedLabel": "Copied!",
+        "ggQ95FtWoM2_defaultLabel": "Copia",
+        "ggRmcX-X6ag_clickedLabel": "Copied!",
+        "ggRmcX-X6ag_defaultLabel": "Copia",
+        "ggSOJ3Ta7ss_text": "<p><span style=\"font-size:11px;\">Save 40% &nbsp;</span></p><p><span style=\"font-size:11px;\">Code:XMAS70</span></p>",
+        "ggSTuAreyfM_errorMessage": "Cannot add product to cart",
+        "ggSTuAreyfM_label": "<span style=\"background-color:rgba(0,0,0,0);color:#FFFFFF;\"><strong>Acquista ora</strong></span>",
+        "ggSTuAreyfM_outOfStockLabel": "Out of stock",
+        "ggSTuAreyfM_successMessage": "Add product to cart successfully",
+        "ggSTuAreyfM_unavailableLabel": "Unavailable",
+        "ggSTuAreyfM_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggYmXqlevSE_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/EU_U20M.jpg",
+        "ggZBWdEUchM_text": "<p><s>€299,99</s></p>",
+        "ggZdBm2yvuI_errorMessage": "Cannot add product to cart",
+        "ggZdBm2yvuI_label": "<span style=\"background-color:rgba(0,0,0,0);color:#FFFFFF;\"><strong>Acquista ora</strong></span>",
+        "ggZdBm2yvuI_outOfStockLabel": "Out of stock",
+        "ggZdBm2yvuI_successMessage": "Add product to cart successfully",
+        "ggZdBm2yvuI_unavailableLabel": "Unavailable",
+        "ggZdBm2yvuI_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggb8-K0L8et_text": "<p><span style=\"font-size:10px;\">Save 48% &nbsp;</span></p><p><span style=\"font-size:10px;\">Code:</span><span style=\"font-size:11px;\">XMAS</span><span style=\"font-size:9px;\">U104</span></p>",
+        "ggblzOUqQsf_clickedLabel": "Copied!",
+        "ggblzOUqQsf_defaultLabel": "Copia",
+        "ggfu_zPKc_n_errorMessage": "Cannot add product to cart",
+        "ggfu_zPKc_n_label": "<span style=\"background-color:rgba(0,0,0,0);color:#FFFFFF;\"><strong>Acquista ora</strong></span>",
+        "ggfu_zPKc_n_outOfStockLabel": "Out of stock",
+        "ggfu_zPKc_n_successMessage": "Add product to cart successfully",
+        "ggfu_zPKc_n_unavailableLabel": "Unavailable",
+        "ggfu_zPKc_n_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggg7q_KXMIL_text": "<p>€119,99</p>",
+        "ggiwQiNb8zr_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "ggjj3WEzX2M_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/EU_MX50.jpg",
+        "ggk5z8q3BBs_text": "<p>€189,99</p>",
+        "gglgXs1OheP_errorMessage": "Cannot add product to cart",
+        "gglgXs1OheP_label": "<span style=\"background-color:rgba(0,0,0,0);color:#FFFFFF;\"><strong>Acquista ora</strong></span>",
+        "gglgXs1OheP_outOfStockLabel": "Out of stock",
+        "gglgXs1OheP_successMessage": "Add product to cart successfully",
+        "gglgXs1OheP_unavailableLabel": "Unavailable",
+        "gglgXs1OheP_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggrNBEJ_bRa_text": "<p><span style=\"font-size:10px;\">Save 40% &nbsp;</span></p><p><span style=\"font-size:10px;\">Code:</span><span style=\"font-size:11px;\">XMAS</span><span style=\"font-size:10px;\">U40</span></p>",
+        "ggraDJ6N7bW_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/EU_D10.jpg",
+        "ggtXD5XqzZD_clickedLabel": "Copied!",
+        "ggtXD5XqzZD_defaultLabel": "Copia",
+        "ggwjmhyyboz_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/EU_T20.jpg",
+        "ggzhyhMUofi_text": "<p>€139,99</p>",
+        "ggzwh5YOXl__clickedLabel": "Copied!",
+        "ggzwh5YOXl__defaultLabel": "Copia"
+      },
+      "type": "gp-section-649756580278960792"
+    },
+    "gp_section_649756580279026328": {
+      "settings": {
+        "checksum": "17bcbe0dad87bfa5492e091b84b0a2ac4b351ef7e16db206c165b77e1c17ed07_1_1_1_0__1",
+        "ggORQW5z7jF_placeholder": "Email",
+        "ggTPLFPZrNZ_text": "<p><span style=\"color:#EEC68B;\"><strong>Subscribe for holiday deals, festive arrivals &amp; more.</strong></span></p>",
+        "ggXITGSA0cf_errorMessage": "Impossible d'envoyer l'e-mail. Veuillez réessayer plus tard.",
+        "ggXITGSA0cf_successMessage": "Merci pour votre abonnement.",
+        "ggeBJZfahiX_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "ggl5wXvoXWx_label": "Submit",
+        "ggnqIHDitWm_text": "<span style=\"color:#EEC68B;\"><strong>Subscribe now to receive a voucher for Ultenic Cleaner.</strong></span>"
+      },
+      "type": "gp-section-649756580279026328"
+    },
+    "gp_section_649756580295738008": {
+      "settings": {
+        "checksum": "e1d9075f2d1a9afb993b9848df720c2dfc36d156b0c3a67ecff00b9212285d14_1_1_1_0__1",
+        "gg-qiCQiniH_label": "<p>Prossimamente......</p>",
+        "gg0H5Na3MYX_clickedLabel": "Copied!",
+        "gg0H5Na3MYX_defaultLabel": "Copia",
+        "gg46qrnHLf3_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Transparent_Christmas_Corner_Decorations.png",
+        "ggXLjq58bEX_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/PC-U19.jpg",
+        "ggYCXuruefP_text": "<p><span style=\"color:#F7F7F7;\"><s><strong>€269,99</strong></s></span></p>",
+        "ggbQ3SCx09b_text": "<p><span style=\"font-size:16px;\">Save 22% |&nbsp;</span></p><p><span style=\"font-size:12px;\">Code: </span><span style=\"font-size:13px;\"><strong>XMASU60</strong></span></p>",
+        "ggc268_aKrb_text": "<p><span style=\"color:#FFFFFF;\"><strong>€129,99</strong></span></p>",
+        "ggeAXQmCxZs_text": "<p><span style=\"color:#FFFFFF;\"><strong>€209,99</strong></span></p>",
+        "ggfGq5CorCj_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/PC-T20_Pro_series.jpg",
+        "ggje1xJohZo_clickedLabel": "Copied!",
+        "ggje1xJohZo_defaultLabel": "Copia",
+        "ggnh52ifm8M_label": "<p>Prossimamente......</p>",
+        "ggzakR0aM7k_text": "<p><span style=\"font-size:16px;\">Save 24% |&nbsp;</span></p><p><span style=\"font-size:11px;\">Code:</span><span style=\"font-size:16px;\"> </span><span style=\"font-size:14px;\"><strong>XMASU19</strong></span></p>",
+        "ggzofa9T2RU_text": "<p><span style=\"color:#FFFFFF;\"><s><strong>€169,99</strong></s></span></p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-649756580295738008"
+    },
+    "gp_section_649756580295803544": {
+      "settings": {
+        "checksum": "9a0fa23124c699be877024eccb8e8219f486046c5d8919fb048a6cf42519944b_1_1_1_0__1",
+        "gg5CHKuB9Kc_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "gg5CHKuB9Kc_background_desktop_videoHtml5": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "gglIlK7nDlC_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/IT_a1f9df12-2dc3-4776-903c-f518c4e44ba0.jpg",
+        "gglIlK7nDlC_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/ITM.png"
+      },
+      "type": "gp-section-649756580295803544"
+    },
+    "gp_section_649756580295869080": {
+      "settings": {
+        "checksum": "715028c58b9f7b541b4bbf1ef9c5d583902f9bbf052a676a596a09824ae3f6ba_1_1_1_0__1"
+      },
+      "type": "gp-section-649756580295869080"
+    },
+    "gp_section_649756580295934616": {
+      "settings": {
+        "checksum": "0a304dc7989e203c8e559fe688dc20fd7fd815638cd442ca6d2d483843d558f9_1_1_1_0__1",
+        "gg3jCbzt6rJ_srcSet_desktop_src": "https://placehold.co/2237x1678?text=Image",
+        "gg3jCbzt6rJ_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/M-T20_Pro_series.jpg",
+        "ggEppmDAv7m_background_mobile_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Christmas_Corner_Decorations_with_Gingerbread_and_Gifts.png",
+        "ggEppmDAv7m_background_tablet_image_src": "https://placehold.co/1200x600?text=Image",
+        "ggGL_W1hh4S_text": "<p><span style=\"color:#FFFFFF;\"><s>€169,99</s></span></p>",
+        "ggJI_DbLJtB_srcSet_desktop_src": "https://placehold.co/2237x1678?text=Image",
+        "ggJI_DbLJtB_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/M-U19.jpg",
+        "gga3qbwuV0Y_text": "<strong>✨ Novità da Ultenic!</strong><br><strong>Offerte esclusive di lancio</strong>",
+        "ggbrOHOG7TF_label": "<p>Acquista ora</p>",
+        "ggc2mb3K_Ee_text": "<p><span style=\"color:#FFFFFF;\">€209,99</span></p>",
+        "ggdkXq0xqv2_text": "<p><span style=\"color:#FFFFFF;font-size:9px;\">Code:<strong><u>XMASU60</u></strong></span></p>",
+        "ggehl38Hf40_text": "<p><span style=\"color:#F7F7F7;\">€129,99</span></p>",
+        "ggg4rNA4n0k_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "gggmKiV-5kv_text": "<p><span style=\"color:#FFFFFF;font-size:9px;\">Code:<strong><u>XMAS19P</u></strong></span></p>",
+        "gggoJAlZHy4_text": "<p><span style=\"color:#FFFFFF;\"><s>€269,99</s></span></p>",
+        "ggjrWbfP84g_label": "<p>Acquista ora</p>",
+        "ggn8e81Bszb_clickedLabel": "Copied!",
+        "ggn8e81Bszb_defaultLabel": "Copia",
+        "ggwfqHWx55H_clickedLabel": "Copied!",
+        "ggwfqHWx55H_defaultLabel": "Copia",
+        "section_preload": "true"
+      },
+      "type": "gp-section-649756580295934616"
+    },
+    "gp_section_649756580296000152": {
+      "settings": {
+        "checksum": "f0c0bc6ee171a9058d749bd734419f18e5988e1173feccb4559251bcab7479ec_1_1_1_0__1",
+        "ggMUwBMHKQe_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/IT_cfb3f128-60c0-4ea3-ad7a-e24f7c408c8e.jpg",
+        "ggMUwBMHKQe_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/M-IT.jpg",
+        "gguSZfBs_Vl_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "section_preload": "true"
+      },
+      "type": "gp-section-649756580296000152"
+    },
+    "gp_section_649756580296065688": {
+      "settings": {
+        "checksum": "58cd4defce75dafb4bf9c25219a7214c88258ee5b793ae3b6befcff9e98ae48b_1_1_1_0__1",
+        "ggJKDqhyDay_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "section_preload": "true"
+      },
+      "type": "gp-section-649756580296065688"
+    },
+    "gp_section_649756580296131224": {
+      "settings": {
+        "checksum": "5e84b0bf876d6fff02f46f5c67934145a96a1952a7c15785ce3ceca1f555df85_1_1_1_0__1",
+        "ggrtcu-cngF_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "ggsmPn8kF9F_text": "<span style=\"color:#F7F4F4;\">Super Savings Bundles</span>",
+        "ggxDl9_V0Tl_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/FR_1.png",
+        "ggy-T9xKWXW_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/FR_2.png"
+      },
+      "type": "gp-section-649756580296131224"
+    },
+    "gp_section_649756580312515224": {
+      "settings": {
+        "checksum": "9b68f973d07675a3fac26bbc0a6e3e1f7dc234b48ccf9d107ebe3d2912a1b690_1_1_1_0__1",
+        "ggfkRjn-zR7_background_desktop_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg",
+        "ggm2bRbItJ5_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/PC-IT.jpg"
+      },
+      "type": "gp-section-649756580312515224"
+    },
+    "gp_section_649756580312580760": {
+      "settings": {
+        "checksum": "324159464873273bf62e9fc90d9ae3074b1efdcb7244e68a40e19a7641b33dd2_1_1_1_0__1",
+        "gg0F7MkV26x_srcSet_desktop_src": "https://placehold.co/2039x737?text=Image",
+        "gg0F7MkV26x_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/IT_2M.png",
+        "gg0bYToI_DQ_text": "<span style=\"color:#F7F4F4;\">Super Savings Bundles</span>",
+        "gg8QvH_pDFp_srcSet_desktop_src": "https://placehold.co/2039x737?text=Image",
+        "gg8QvH_pDFp_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/IT_1M.png",
+        "ggMr7UtZ5M7_background_desktop_image_src": "https://placehold.co/1920x6900?text=Image",
+        "ggMr7UtZ5M7_background_mobile_image_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/Background.jpg"
+      },
+      "type": "gp-section-649756580312580760"
+    }
+  },
+  "order": [
+    "gp_section_649756580296000152",
+    "gp_section_649756580296065688",
+    "gp_section_649756580295934616",
+    "gp_section_649756580295738008",
+    "gp_section_649756580278960792",
+    "gp_section_649756580296131224",
+    "gp_section_649756580312580760",
+    "gp_section_649756580295803544",
+    "gp_section_649756580312515224",
+    "gp_section_649756580279026328",
+    "gp_section_649756580295869080"
+  ]
+}

@@ -42,6 +42,23 @@
             "show_taxes_notice": false
           }
         },
+        "klarna_on_site_messaging_app_block_MX8Phm": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "paypal_payments_studio_paypal_messaging_V7NTmR": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-messaging/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "font_size": 14,
+            "letter_spacing": 0
+          }
+        },
         "liquid_JkJiA7": {
           "type": "liquid",
           "disabled": true,
@@ -116,6 +133,18 @@
             "payment_button_text_color": ""
           }
         },
+        "paypal_payments_studio_paypal_product_button_crVYPa": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-product-button/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "hide_button": false,
+            "button_color": "default",
+            "button_shape": "default",
+            "font_size": 14,
+            "letter_spacing": 0,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
         "associated_products_VaCJ47": {
           "type": "associated_products",
           "settings": {
@@ -153,6 +182,8 @@
         "badges",
         "judge_me_reviews_preview_badge_DbyMng",
         "price",
+        "klarna_on_site_messaging_app_block_MX8Phm",
+        "paypal_payments_studio_paypal_messaging_V7NTmR",
         "liquid_JkJiA7",
         "rating",
         "separator",
@@ -163,6 +194,7 @@
         "klip_coupons_klip_app_section_product_RzGYzP",
         "variant_picker",
         "buy_buttons",
+        "paypal_payments_studio_paypal_product_button_crVYPa",
         "associated_products_VaCJ47",
         "boostly_product_page_enhancer_benifit_boxes_AQAHaA"
       ],
@@ -1113,6 +1145,9 @@
             "r_wapper": "",
             "r_max_width": 1920,
             "r_padding_block": 0,
+            "layout": "",
+            "layout_tablet": "",
+            "layout_mobile": "",
             "one_col_on_mobile": false,
             "hide_write_review_from": false,
             "hide_title_image_form": false

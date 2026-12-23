@@ -90,6 +90,16 @@
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "disabled": true,
           "settings": {}
+        },
+        "klarna_on_site_messaging_app_block_AayN6Y": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "top-strip-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
         }
       },
       "block_order": [
@@ -105,7 +115,8 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
-        "judge_me_reviews_preview_badge_7BkEMc"
+        "judge_me_reviews_preview_badge_7BkEMc",
+        "klarna_on_site_messaging_app_block_AayN6Y"
       ],
       "settings": {
         "full_width": true,

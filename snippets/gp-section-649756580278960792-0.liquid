@@ -1,0 +1,2172 @@
+
+    
+
+    
+
+    
+    <gp-row
+      data-id="gUHNKEOK0Q" id="gUHNKEOK0Q" data-same-height-subgrid-container
+      class="gUHNKEOK0Q gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--op-mobile:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:58px;--ml-mobile:auto;--mb-mobile:var(--g-s-3xl);--mr-mobile:auto;--mb-tablet:58px;--cg:25px;--rg:16px;--rg-tablet:16px;--rg-mobile:16px;--gtc:minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr);--gtc-mobile:minmax(0, 12fr);--w:1000px;--w-mobile:var(--g-ct-w, 100%);--h:auto;--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{},"uid":"gUHNKEOK0Q"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gyiyxnseEy gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+      {%- assign gpBkProduct = product -%}
+      
+      {%- liquid
+        if request.page_type == 'product'
+          if 'static' == 'static'
+            if '8403471007930' == 'latest'
+              paginate collections.all.products by 100000
+                assign product = collections.all.products | sort: 'created_at' | reverse | first
+              endpaginate
+            else
+              assign product = all_products['ultenic-u20-mopper-aspirapolvere-senza-fili']
+              assign productId = '8403471007930' | times: 1
+              if product == empty or product == null
+                paginate collections.all.products by 100000
+                  for item in collections.all.products
+                    if item.id == productId
+                      assign product = item
+                    endif
+                  endfor
+                endpaginate
+              endif
+            endif
+          endif
+        else
+          if '8403471007930' == 'latest'
+            paginate collections.all.products by 100000
+              assign product = collections.all.products | sort: 'created_at'| reverse | first
+            endpaginate
+          else
+            assign product = all_products['ultenic-u20-mopper-aspirapolvere-senza-fili']
+            assign productId = '8403471007930' | times: 1
+            if product == empty or product == null
+              paginate collections.all.products by 100000
+                for item in collections.all.products
+                  if item.id == productId
+                    assign product = item
+                  endif
+                endfor
+              endpaginate
+            endif
+          endif
+        endif
+      -%}
+    
+    
+    {% if product != empty and product != null %}
+      
+      {%- assign initVariantId =  -%}
+      {%- assign product_form_id = 'product-form-' | append: "gzp77lKzWy" -%}
+      {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%-if productSelectedVariant == empty or productSelectedVariant == null -%}
+        {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {%-if variant == empty or variant == null -%}
+        {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {% unless isSettingSameHeightProductList %}
+        {%- assign isSettingSameHeightProductList = false -%}
+      {% endunless %}
+    
+      <gp-product
+        data-uid="gzp77lKzWy"
+        data-id="gzp77lKzWy"
+        
+        
+        gp-context='{"productId": {{ product.id }}, "preSelectedOptionIds": [], "isSyncProduct": "true", "hasPreSelected": false, "hasOnlyDefaultVariant": {{ product.has_only_default_variant }}, "variantSelected": {{ variant | json | escape }},  "inventory_management": {{ variant.inventory_management | json | escape  }}, "inventory_policy": {{ variant.inventory_policy | json | escape }}, "inventoryQuantity": {{ variant.inventory_quantity | default: 0 }}, "quantity": 1, "formId": "{{ product_form_id }}" }'
+      >
+        <script gp-data type="application/json">{"variantSelected": {{ variant | json }}, "quantity": 1, "productUrl":{{ product.url | json }}, "productHandle":{{ product.handle | json }}, "collectionUrl": {{ collection.url | json }}, "collectionHandle": {{ collection.handle | json }}}</script>
+        <product-form class="product-form">
+          {%- form 'product', product, id: product_form_id, class: 'form contents', data-type: 'add-to-cart-form', autocomplete: 'off'  -%}
+            <input type="hidden" name="id" value="{{ variant.id }}" />
+            <input type="hidden" name="quantity" value="{{ quantity }}" />
+            <button type="submit" onclick="return false;" style="display:none;"></button>
+            
+    
+
+    
+
+    
+    <gp-row
+      data-id="gzp77lKzWy-row" id="gzp77lKzWy" data-same-height-subgrid-container
+      class="gzp77lKzWy gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:solid;--bw:2px 2px 2px 2px;--bc:#ECECEC;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:32px;--rg:32px;--rg-mobile:16px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:600px;--bgc:transparent;--bgi:url();--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"color":"transparent","type":"color"}},"uid":"gzp77lKzWy"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gRV9GhKgFF gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gYmXqlevSE"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:center"
+      class="gp-group/image gp-relative force-publish-1796828876271 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gYmXqlevSE"
+    >
+      <a
+        href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-u20-mopper-aspiradora-sin-cable" target="_self" title
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <picture style="border-radius:inherit" class="gp-contents">
+      
+      
+      
+      <img
+        
+        src="{{ section.settings.ggYmXqlevSE_srcSet_desktop_src }}" srcset="{{ section.settings.ggYmXqlevSE_srcSet_desktop_src | append: '?width=480' | replace: '?', '&' | replace_first: '&', '?' }} 768w, {{ section.settings.ggYmXqlevSE_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1024w, {{ section.settings.ggYmXqlevSE_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1440w" sizes="(max-width: 1024px) 50vw, 100vw" loading="lazy" fetchpriority="low"
+        alt=""
+        width="100%"
+        style="--aspect:auto;--aspect-tablet:auto;--aspect-mobile:auto;--objf:cover;--w:100%;--w-tablet:100%;--w-mobile:100%;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:transparent;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--radiusType:rounded;--shadow:none"
+        class="gp-inline-block gp-w-full gp-max-w-full"
+      />
+    
+    </picture>
+  
+      </a>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gvx4rAEVwV gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--pl:var(--g-s-s);--pr:var(--g-s-s);--mb-mobile:var(--g-s-s);--pl-mobile:0px;--pr-mobile:0px" class="gCz9RnG1wW ">
+      {% unless product %}<p>{{ 'gempages.ProductTitle.product_not_found' | t }}</p>{% else %}
+      <gp-product-title>
+        <script gp-data type="application/json">{"setting":{"linkProduct":true},"uid":"gCz9RnG1wW"}</script>
+        <a href="{{ product.url }}" title="{{ product.title }}" class="gp-product-title-link-wrapper">
+            
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gCz9RnG1wW"
+      class="gCz9RnG1wW"
+      style="--dynamic-source-color:#F4F4F4"
+    >
+      <div  >
+        <h3
+          data-gp-text
+          class="gp-g-subheading-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ta:center;--ta-mobile:center;--line-clamp:2;--line-clamp-tablet:2;--line-clamp-mobile:0;--c:#ECECEC;--size:16px;--size-tablet:18px;--size-mobile:16px;--weight:bold;word-break:break-word;overflow:hidden"
+        >
+          {{ product.title }}
+        </h3>
+      </div>
+    </div>
+    
+            </a>
+      </gp-product-title>
+      {%- unless gp_script_gp_product_title_v7_5_js -%}{%- assign gp_script_gp_product_title_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-title-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    {% endunless %}
+      </div>
+    
+
+    
+
+    
+    <gp-row
+      data-id="g_db7BchS_" id="g_db7BchS_" data-same-height-subgrid-container
+      class="g_db7BchS_ gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--mb-mobile:0px;--mb-tablet:0px;--cg:11px;--rg:0px;--gtc:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--h:auto;--pc:center"
+    >
+      <script gp-data type="application/json">{"background":{},"uid":"g_db7BchS_"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gDD1mkWXtC gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gzhyhMUofi"
+      class="gzhyhMUofi"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:27px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.ggzhyhMUofi_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gfbCakNLTY gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gNCCl8Tq9M"
+      class="gNCCl8Tq9M"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.ggNCCl8Tq9M_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    
+
+    
+
+    
+    <gp-row
+      data-id="gnXMIauiAy" id="gnXMIauiAy" data-same-height-subgrid-container
+      class="gnXMIauiAy gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--mb:var(--g-s-s);--pt:1px;--pl:1px;--pb:1px;--pr:1px;--pt-tablet:1px;--pl-tablet:1px;--pb-tablet:1px;--pr-tablet:1px;--pt-mobile:1px;--pl-mobile:1px;--pb-mobile:1px;--pr-mobile:1px;--d:grid;--d-tablet:grid;--d-mobile:grid;--bs:solid;--bw:3px 3px 3px 3px;--bc:#FFFFFF;--shadow:none;--op:100%;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:8px;--rg:0px;--gtc:minmax(0, 7fr) minmax(0, 5fr);--w:400px;--h:auto;--of:hidden;--of-tablet:hidden;--of-mobile:hidden;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"type":"color","color":"#00000000","image":{"src":"","width":0,"height":0},"size":"cover","position":{"x":50,"y":50},"repeat":"no-repeat","attachment":"scroll","preload":false}},"uid":"gnXMIauiAy"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g0ZeJOe2da gp-relative gp-flex gp-flex-col"
+    >
+      <div
+      data-same-height-display-contents
+      
+      class="gI-vIEPqze gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gFS1XFR_N_"
+      class="gFS1XFR_N_"
+      style="--ta:center;--mt:0px;--ml:0px;--mb:0px;--mr:0px;--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--op:100%;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:center">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:16px;--size-tablet:16px;--size-mobile:16px;--lh:150%;--lh-tablet:180%;--lh-mobile:180%;--ls:normal;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pl:0px;--pr:0px;--pt:0px;--pb:0px;overflow:hidden"
+        >
+          {{ section.settings.ggFS1XFR_N__text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gf7VaXoUyZ gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--op:100%" class="gblzOUqQsf ">
+      
+    <gp-coupon data-id="gblzOUqQsf" data-active="false" gp-setting='{"defaultLabel":"{{ section.settings.ggblzOUqQsf_defaultLabel }}","clickedLabel":"{{ section.settings.ggblzOUqQsf_clickedLabel }}","copyContent":"XMAS60","uid":"gblzOUqQsf","enableTextStyle":true}' class="gp-coupon [&_button]:data-[active=true]:!gp-bg-[#2C934E]">
+    <style>.gp-coupon[data-active="true"] .gblzOUqQsf::before {
+        ;
+        ;
+        box-shadow:  !important;
+      }
+      .gp-coupon[data-active="true"] .gblzOUqQsf {
+        ;
+        box-shadow:  !important;
+      }.gp-coupon[data-active="true"] button {
+  background-color: #2C934E !important;
+}</style>
+    
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--ta:left" >
+        <style>[data-id="gblzOUqQsf"].gp-button-base::before, [data-id="gblzOUqQsf-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      
+  
+    }
+  
+      
+  [data-id="gblzOUqQsf"]:hover::before, [data-id="gblzOUqQsf-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="gblzOUqQsf-interaction" dataId="gblzOUqQsf-interaction" data-state="idle" aria-label="Copia"
+          
+          type="button"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:8px;--pr:8px;--pt:8px;--pb:8px;--pl-mobile:6px;--pr-mobile:6px;--pt-mobile:6px;--pb-mobile:6px;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--hvr-bblr:20px;--hvr-bbrr:20px;--hvr-btlr:20px;--hvr-btrr:20px;--bg:#C5453F;--hvr-bg:var(--g-c-highlight, highlight);--c:var(--g-c-text-3, text-3);--size:16px;--size-tablet:16px;--size-mobile:10px"
+          class="gblzOUqQsf gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" data-id="508414808601461096"><path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32Zm-8,128H176V88a8,8,0,0,0-8-8H96V48H208Z"></path></svg>
+    </span>
+  
+          
+    <span
+      data-gp-text
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.ggblzOUqQsf_defaultLabel }}
+    </span>
+        </div>
+        
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-coupon>
+    {%- unless gp_script_gp_coupon_v7_5_js -%}{%- assign gp_script_gp_coupon_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-coupon-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    {%- assign total_combinations = 1 -%}
+    {% for option in product.options_with_values %}{%- assign total_combinations = total_combinations | times: option.values.size -%}{% endfor %}
+    {%- liquid
+      assign inventory_quantity = variant.inventory_quantity | default: 0
+      assign is_in_stock = variant.available
+    -%}
+    <gp-product-button
+      
+      gp-data-wrapper="true"
+      gp-href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-u20-mopper-aspirapolvere-senza-fili"
+      class="gp-product-button"
+      gp-label-out-of-stock="{{ section.settings.ggZdBm2yvuI_outOfStockLabel }}"
+      gp-label-unavailable="{{ section.settings.ggZdBm2yvuI_unavailableLabel }}"
+      data-variant-selection-required-message="{{ section.settings.ggZdBm2yvuI_variantSelectionRequiredMessage | escape }}"
+      gp-enable-third-partycart="{{shop.metafields.GEMPAGES.enableThirdPartyCart}}"
+      gp-error-message="{{ section.settings.ggZdBm2yvuI_errorMessage | escape }}"
+      gp-success-message="{{ section.settings.ggZdBm2yvuI_successMessage | escape }}"
+      gp-data="go-to-url"
+      data-variant-selection-required-message="{{ section.settings.ggZdBm2yvuI_variantSelectionRequiredMessage }}"
+    >
+      <script gp-data type="application/json">{"styles":{"errorTypo":{"attrs":{"color":"error"},"type":"paragraph-2"},"successTypo":{"attrs":{"color":"success"},"type":"paragraph-2"}},"setting":{"errorType":"built-in","actionEffect":"go-to-url","enableMessage":true,"label":"<span style=&quot;background-color:rgba(0,0,0,0);color:#FFFFFF;&quot;><strong>Acquista ora</strong></span>","outOfStockLabel":"Out of stock","customURL":{"link":"/products/ultenic-u20-mopper-aspirapolvere-senza-fili","target":"_self"}},"variantID":"{{variant.id}}","inStock":"{{variant.available}}","totalVariant":"{{total_combinations}}"}</script>
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% unless variant.available %} !gp-hidden {% endunless %}">
+        <style>[data-id="gZdBm2yvuI"].gp-button-base::before, [data-id="gZdBm2yvuI-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: #121212;
+  
+    
+      border-bottom-left-radius: 80px;
+      border-bottom-right-radius: 80px;
+      border-top-left-radius: 80px;
+      border-top-right-radius: 80px;
+      
+  
+    }
+  
+      
+  [data-id="gZdBm2yvuI"]:hover::before, [data-id="gZdBm2yvuI-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="gZdBm2yvuI" dataId="gZdBm2yvuI" data-state="idle" aria-label="Acquista ora"
+          name="add" gp-data-hidden="{% unless variant.available %}true{% endunless %}"
+          type="submit"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bblr:80px;--bbrr:80px;--btlr:80px;--btrr:80px;--hvr-bblr:80px;--hvr-bbrr:80px;--hvr-btlr:80px;--hvr-btrr:80px;--hvr-bg:var(--g-c-highlight, highlight);--bg:#CC3024;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-button-atc tcustomizer-submit-button gZdBm2yvuI gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1 undefined"
+        >
+        
+  <svg
+    class="gp-invisible gp-absolute gp-h-5 gp-w-5 group-data-[state=loading]:gp-animate-spin group-data-[state=loading]:gp-visible"
+    xmlns="http://www.w3.org/2000/svg"
+    fill="none"
+    viewBox="0 0 24 24"
+  >
+    <circle
+      class="gp-opacity-25"
+      cx="12"
+      cy="12"
+      r="10"
+      stroke="currentColor"
+      stroke-width="4"
+    ></circle>
+    <path
+      class="gp-opacity-75"
+      fill="currentColor"
+      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+    ></path>
+  </svg>
+
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.ggZdBm2yvuI_label }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% if variant.available %} !gp-hidden {% endif %}">
+        <style>[data-id="gZdBm2yvuI-sold-out"].gp-button-base::before, [data-id="gZdBm2yvuI-sold-out-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+  
+    }
+  
+      
+  [data-id="gZdBm2yvuI-sold-out"]:hover::before, [data-id="gZdBm2yvuI-sold-out-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="gZdBm2yvuI-sold-out" dataId="gZdBm2yvuI-sold-out" data-state="idle" aria-label="{{ section.settings.ggZdBm2yvuI_outOfStockLabel }}"
+          gp-data-hidden="{% if variant.available %}true{% endif %}"
+          type="button"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bg:#B7B7B7;--hvr-bg:#B7B7B7;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-cursor-default gp-opacity-30 btn-disabled gp-button-sold-out gZdBm2yvuI-sold-out gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30  gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.ggZdBm2yvuI_outOfStockLabel }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-product-button>
+    {%- unless gp_script_gp_product_button_v7_5_js -%}{%- assign gp_script_gp_product_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+          {%- endform -%}
+        </product-form>
+      </gp-product>
+      {%- assign product = gpBkProduct -%}
+    {% else %}
+      <div class="gp-text-center">{{ 'gempages.Product.product_not_found' | t }}</div>
+    {% endif %}
+    {%- unless gp_script_gp_product_v7_5_js -%}{%- assign gp_script_gp_product_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gC8owTKpq1 gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+      {%- assign gpBkProduct = product -%}
+      
+      {%- liquid
+        if request.page_type == 'product'
+          if 'static' == 'static'
+            if '8160332710074' == 'latest'
+              paginate collections.all.products by 100000
+                assign product = collections.all.products | sort: 'created_at' | reverse | first
+              endpaginate
+            else
+              assign product = all_products['ultenic-t20-pro']
+              assign productId = '8160332710074' | times: 1
+              if product == empty or product == null
+                paginate collections.all.products by 100000
+                  for item in collections.all.products
+                    if item.id == productId
+                      assign product = item
+                    endif
+                  endfor
+                endpaginate
+              endif
+            endif
+          endif
+        else
+          if '8160332710074' == 'latest'
+            paginate collections.all.products by 100000
+              assign product = collections.all.products | sort: 'created_at'| reverse | first
+            endpaginate
+          else
+            assign product = all_products['ultenic-t20-pro']
+            assign productId = '8160332710074' | times: 1
+            if product == empty or product == null
+              paginate collections.all.products by 100000
+                for item in collections.all.products
+                  if item.id == productId
+                    assign product = item
+                  endif
+                endfor
+              endpaginate
+            endif
+          endif
+        endif
+      -%}
+    
+    
+    {% if product != empty and product != null %}
+      
+      {%- assign initVariantId =  -%}
+      {%- assign product_form_id = 'product-form-' | append: "gcpusTQzVu" -%}
+      {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%-if productSelectedVariant == empty or productSelectedVariant == null -%}
+        {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {%-if variant == empty or variant == null -%}
+        {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {% unless isSettingSameHeightProductList %}
+        {%- assign isSettingSameHeightProductList = false -%}
+      {% endunless %}
+    
+      <gp-product
+        data-uid="gcpusTQzVu"
+        data-id="gcpusTQzVu"
+        
+        
+        gp-context='{"productId": {{ product.id }}, "preSelectedOptionIds": [], "isSyncProduct": "true", "hasPreSelected": false, "hasOnlyDefaultVariant": {{ product.has_only_default_variant }}, "variantSelected": {{ variant | json | escape }},  "inventory_management": {{ variant.inventory_management | json | escape  }}, "inventory_policy": {{ variant.inventory_policy | json | escape }}, "inventoryQuantity": {{ variant.inventory_quantity | default: 0 }}, "quantity": 1, "formId": "{{ product_form_id }}" }'
+      >
+        <script gp-data type="application/json">{"variantSelected": {{ variant | json }}, "quantity": 1, "productUrl":{{ product.url | json }}, "productHandle":{{ product.handle | json }}, "collectionUrl": {{ collection.url | json }}, "collectionHandle": {{ collection.handle | json }}}</script>
+        <product-form class="product-form">
+          {%- form 'product', product, id: product_form_id, class: 'form contents', data-type: 'add-to-cart-form', autocomplete: 'off'  -%}
+            <input type="hidden" name="id" value="{{ variant.id }}" />
+            <input type="hidden" name="quantity" value="{{ quantity }}" />
+            <button type="submit" onclick="return false;" style="display:none;"></button>
+            
+    
+
+    
+
+    
+    <gp-row
+      data-id="gcpusTQzVu-row" id="gcpusTQzVu" data-same-height-subgrid-container
+      class="gcpusTQzVu gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:solid;--bw:2px 2px 2px 2px;--bc:#ECECEC;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:32px;--rg:32px;--rg-mobile:16px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:600px;--bgc:transparent;--bgi:url();--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"color":"transparent","type":"color"}},"uid":"gcpusTQzVu"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gpBeG-0R-b gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gwjmhyyboz"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:center"
+      class="gp-group/image gp-relative force-publish-1796828876321 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gwjmhyyboz"
+    >
+      <a
+        href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-t20-pro" target="_self" title
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <picture style="border-radius:inherit" class="gp-contents">
+      
+      
+      
+      <img
+        
+        src="{{ section.settings.ggwjmhyyboz_srcSet_desktop_src }}" srcset="{{ section.settings.ggwjmhyyboz_srcSet_desktop_src | append: '?width=480' | replace: '?', '&' | replace_first: '&', '?' }} 768w, {{ section.settings.ggwjmhyyboz_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1024w, {{ section.settings.ggwjmhyyboz_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1440w" sizes="(max-width: 1024px) 50vw, 100vw" loading="lazy" fetchpriority="low"
+        alt=""
+        width="100%"
+        style="--aspect:auto;--aspect-tablet:auto;--aspect-mobile:auto;--objf:cover;--w:100%;--w-tablet:100%;--w-mobile:100%;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:transparent;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--radiusType:rounded;--shadow:none"
+        class="gp-inline-block gp-w-full gp-max-w-full"
+      />
+    
+    </picture>
+  
+      </a>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="g4HreKvcXG gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--pl:var(--g-s-s);--pr:var(--g-s-s);--mb-mobile:var(--g-s-s);--pl-mobile:0px;--pr-mobile:0px" class="gyaOLj9yq4 ">
+      {% unless product %}<p>{{ 'gempages.ProductTitle.product_not_found' | t }}</p>{% else %}
+      <gp-product-title>
+        <script gp-data type="application/json">{"setting":{"linkProduct":true},"uid":"gyaOLj9yq4"}</script>
+        <a href="{{ product.url }}" title="{{ product.title }}" class="gp-product-title-link-wrapper">
+            
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gyaOLj9yq4"
+      class="gyaOLj9yq4"
+      style="--dynamic-source-color:#F4F4F4"
+    >
+      <div  >
+        <h3
+          data-gp-text
+          class="gp-g-subheading-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ta:center;--ta-mobile:center;--line-clamp:2;--line-clamp-tablet:2;--line-clamp-mobile:0;--c:#ECECEC;--size:16px;--size-tablet:18px;--size-mobile:16px;--weight:bold;word-break:break-word;overflow:hidden"
+        >
+          {{ product.title }}
+        </h3>
+      </div>
+    </div>
+    
+            </a>
+      </gp-product-title>
+      {%- unless gp_script_gp_product_title_v7_5_js -%}{%- assign gp_script_gp_product_title_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-title-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    {% endunless %}
+      </div>
+    
+
+    
+
+    
+    <gp-row
+      data-id="gDT70cGYjI" id="gDT70cGYjI" data-same-height-subgrid-container
+      class="gDT70cGYjI gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--mb-mobile:0px;--mb-tablet:0px;--cg:11px;--rg:0px;--gtc:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--h:auto;--pc:center"
+    >
+      <script gp-data type="application/json">{"background":{},"uid":"gDT70cGYjI"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gSFAGl7y8E gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gk5z8q3BBs"
+      class="gk5z8q3BBs"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:27px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.ggk5z8q3BBs_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g7lP3iRtHT gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gZBWdEUchM"
+      class="gZBWdEUchM"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.ggZBWdEUchM_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    
+
+    
+
+    
+    <gp-row
+      data-id="gM71IKm0g2" id="gM71IKm0g2" data-same-height-subgrid-container
+      class="gM71IKm0g2 gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--mb:var(--g-s-s);--pt:1px;--pl:1px;--pb:1px;--pr:1px;--pt-tablet:1px;--pl-tablet:1px;--pb-tablet:1px;--pr-tablet:1px;--pt-mobile:1px;--pl-mobile:1px;--pb-mobile:1px;--pr-mobile:1px;--d:grid;--d-tablet:grid;--d-mobile:grid;--bs:solid;--bw:3px 3px 3px 3px;--bc:#FFFFFF;--shadow:none;--op:100%;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:8px;--rg:0px;--gtc:minmax(0, 7fr) minmax(0, 5fr);--w:400px;--h:auto;--of:hidden;--of-tablet:hidden;--of-mobile:hidden;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"type":"color","color":"#00000000","image":{"src":"","width":0,"height":0},"size":"cover","position":{"x":50,"y":50},"repeat":"no-repeat","attachment":"scroll","preload":false}},"uid":"gM71IKm0g2"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g4IyldvlxO gp-relative gp-flex gp-flex-col"
+    >
+      <div
+      data-same-height-display-contents
+      
+      class="gRttRH-fC7 gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gIM-PxwQKe"
+      class="gIM-PxwQKe"
+      style="--ta:center;--mt:0px;--ml:0px;--mb:0px;--mr:0px;--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--op:100%;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:center">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:16px;--size-tablet:16px;--size-mobile:16px;--lh:150%;--lh-tablet:180%;--lh-mobile:180%;--ls:normal;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pl:0px;--pr:0px;--pt:0px;--pb:0px;overflow:hidden"
+        >
+          {{ section.settings.ggIM-PxwQKe_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gIvcGAh7Zd gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--op:100%" class="gzwh5YOXl_ ">
+      
+    <gp-coupon data-id="gzwh5YOXl_" data-active="false" gp-setting='{"defaultLabel":"{{ section.settings.ggzwh5YOXl__defaultLabel }}","clickedLabel":"{{ section.settings.ggzwh5YOXl__clickedLabel }}","copyContent":"XMAS110","uid":"gzwh5YOXl_","enableTextStyle":true}' class="gp-coupon [&_button]:data-[active=true]:!gp-bg-[#2C934E]">
+    <style>.gp-coupon[data-active="true"] .gzwh5YOXl_::before {
+        ;
+        ;
+        box-shadow:  !important;
+      }
+      .gp-coupon[data-active="true"] .gzwh5YOXl_ {
+        ;
+        box-shadow:  !important;
+      }.gp-coupon[data-active="true"] button {
+  background-color: #2C934E !important;
+}</style>
+    
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--ta:left" >
+        <style>[data-id="gzwh5YOXl_"].gp-button-base::before, [data-id="gzwh5YOXl_-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      
+  
+    }
+  
+      
+  [data-id="gzwh5YOXl_"]:hover::before, [data-id="gzwh5YOXl_-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="gzwh5YOXl_-interaction" dataId="gzwh5YOXl_-interaction" data-state="idle" aria-label="Copia"
+          
+          type="button"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:8px;--pr:8px;--pt:8px;--pb:8px;--pl-mobile:6px;--pr-mobile:6px;--pt-mobile:6px;--pb-mobile:6px;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--hvr-bblr:20px;--hvr-bbrr:20px;--hvr-btlr:20px;--hvr-btrr:20px;--bg:#C5453F;--hvr-bg:var(--g-c-highlight, highlight);--c:var(--g-c-text-3, text-3);--size:16px;--size-tablet:16px;--size-mobile:10px"
+          class="gzwh5YOXl_ gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" data-id="508414808601461096"><path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32Zm-8,128H176V88a8,8,0,0,0-8-8H96V48H208Z"></path></svg>
+    </span>
+  
+          
+    <span
+      data-gp-text
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.ggzwh5YOXl__defaultLabel }}
+    </span>
+        </div>
+        
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-coupon>
+    {%- unless gp_script_gp_coupon_v7_5_js -%}{%- assign gp_script_gp_coupon_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-coupon-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    {%- assign total_combinations = 1 -%}
+    {% for option in product.options_with_values %}{%- assign total_combinations = total_combinations | times: option.values.size -%}{% endfor %}
+    {%- liquid
+      assign inventory_quantity = variant.inventory_quantity | default: 0
+      assign is_in_stock = variant.available
+    -%}
+    <gp-product-button
+      
+      gp-data-wrapper="true"
+      gp-href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-t20-pro"
+      class="gp-product-button"
+      gp-label-out-of-stock="{{ section.settings.gglgXs1OheP_outOfStockLabel }}"
+      gp-label-unavailable="{{ section.settings.gglgXs1OheP_unavailableLabel }}"
+      data-variant-selection-required-message="{{ section.settings.gglgXs1OheP_variantSelectionRequiredMessage | escape }}"
+      gp-enable-third-partycart="{{shop.metafields.GEMPAGES.enableThirdPartyCart}}"
+      gp-error-message="{{ section.settings.gglgXs1OheP_errorMessage | escape }}"
+      gp-success-message="{{ section.settings.gglgXs1OheP_successMessage | escape }}"
+      gp-data="go-to-url"
+      data-variant-selection-required-message="{{ section.settings.gglgXs1OheP_variantSelectionRequiredMessage }}"
+    >
+      <script gp-data type="application/json">{"styles":{"errorTypo":{"attrs":{"color":"error"},"type":"paragraph-2"},"successTypo":{"attrs":{"color":"success"},"type":"paragraph-2"}},"setting":{"errorType":"built-in","actionEffect":"go-to-url","enableMessage":true,"label":"<span style=&quot;background-color:rgba(0,0,0,0);color:#FFFFFF;&quot;><strong>Acquista ora</strong></span>","outOfStockLabel":"Out of stock","customURL":{"link":"/products/ultenic-t20-pro","target":"_self"}},"variantID":"{{variant.id}}","inStock":"{{variant.available}}","totalVariant":"{{total_combinations}}"}</script>
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% unless variant.available %} !gp-hidden {% endunless %}">
+        <style>[data-id="glgXs1OheP"].gp-button-base::before, [data-id="glgXs1OheP-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: #121212;
+  
+    
+      border-bottom-left-radius: 80px;
+      border-bottom-right-radius: 80px;
+      border-top-left-radius: 80px;
+      border-top-right-radius: 80px;
+      
+  
+    }
+  
+      
+  [data-id="glgXs1OheP"]:hover::before, [data-id="glgXs1OheP-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="glgXs1OheP" dataId="glgXs1OheP" data-state="idle" aria-label="Acquista ora"
+          name="add" gp-data-hidden="{% unless variant.available %}true{% endunless %}"
+          type="submit"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bblr:80px;--bbrr:80px;--btlr:80px;--btrr:80px;--hvr-bblr:80px;--hvr-bbrr:80px;--hvr-btlr:80px;--hvr-btrr:80px;--hvr-bg:var(--g-c-highlight, highlight);--bg:#CC3024;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-button-atc tcustomizer-submit-button glgXs1OheP gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1 undefined"
+        >
+        
+  <svg
+    class="gp-invisible gp-absolute gp-h-5 gp-w-5 group-data-[state=loading]:gp-animate-spin group-data-[state=loading]:gp-visible"
+    xmlns="http://www.w3.org/2000/svg"
+    fill="none"
+    viewBox="0 0 24 24"
+  >
+    <circle
+      class="gp-opacity-25"
+      cx="12"
+      cy="12"
+      r="10"
+      stroke="currentColor"
+      stroke-width="4"
+    ></circle>
+    <path
+      class="gp-opacity-75"
+      fill="currentColor"
+      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+    ></path>
+  </svg>
+
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gglgXs1OheP_label }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% if variant.available %} !gp-hidden {% endif %}">
+        <style>[data-id="glgXs1OheP-sold-out"].gp-button-base::before, [data-id="glgXs1OheP-sold-out-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+  
+    }
+  
+      
+  [data-id="glgXs1OheP-sold-out"]:hover::before, [data-id="glgXs1OheP-sold-out-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="glgXs1OheP-sold-out" dataId="glgXs1OheP-sold-out" data-state="idle" aria-label="{{ section.settings.gglgXs1OheP_outOfStockLabel }}"
+          gp-data-hidden="{% if variant.available %}true{% endif %}"
+          type="button"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bg:#B7B7B7;--hvr-bg:#B7B7B7;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-cursor-default gp-opacity-30 btn-disabled gp-button-sold-out glgXs1OheP-sold-out gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30  gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gglgXs1OheP_outOfStockLabel }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-product-button>
+    {%- unless gp_script_gp_product_button_v7_5_js -%}{%- assign gp_script_gp_product_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+          {%- endform -%}
+        </product-form>
+      </gp-product>
+      {%- assign product = gpBkProduct -%}
+    {% else %}
+      <div class="gp-text-center">{{ 'gempages.Product.product_not_found' | t }}</div>
+    {% endif %}
+    {%- unless gp_script_gp_product_v7_5_js -%}{%- assign gp_script_gp_product_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gdiZ9Fymll gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+      {%- assign gpBkProduct = product -%}
+      
+      {%- liquid
+        if request.page_type == 'product'
+          if 'static' == 'static'
+            if '8378506903738' == 'latest'
+              paginate collections.all.products by 100000
+                assign product = collections.all.products | sort: 'created_at' | reverse | first
+              endpaginate
+            else
+              assign product = all_products['ultenic-mx50-robot-aspirapolvere-lavapavimenti']
+              assign productId = '8378506903738' | times: 1
+              if product == empty or product == null
+                paginate collections.all.products by 100000
+                  for item in collections.all.products
+                    if item.id == productId
+                      assign product = item
+                    endif
+                  endfor
+                endpaginate
+              endif
+            endif
+          endif
+        else
+          if '8378506903738' == 'latest'
+            paginate collections.all.products by 100000
+              assign product = collections.all.products | sort: 'created_at'| reverse | first
+            endpaginate
+          else
+            assign product = all_products['ultenic-mx50-robot-aspirapolvere-lavapavimenti']
+            assign productId = '8378506903738' | times: 1
+            if product == empty or product == null
+              paginate collections.all.products by 100000
+                for item in collections.all.products
+                  if item.id == productId
+                    assign product = item
+                  endif
+                endfor
+              endpaginate
+            endif
+          endif
+        endif
+      -%}
+    
+    
+    {% if product != empty and product != null %}
+      
+      {%- assign initVariantId =  -%}
+      {%- assign product_form_id = 'product-form-' | append: "gAKXxRUB5U" -%}
+      {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%-if productSelectedVariant == empty or productSelectedVariant == null -%}
+        {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {%-if variant == empty or variant == null -%}
+        {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {% unless isSettingSameHeightProductList %}
+        {%- assign isSettingSameHeightProductList = false -%}
+      {% endunless %}
+    
+      <gp-product
+        data-uid="gAKXxRUB5U"
+        data-id="gAKXxRUB5U"
+        
+        
+        gp-context='{"productId": {{ product.id }}, "preSelectedOptionIds": [], "isSyncProduct": "true", "hasPreSelected": false, "hasOnlyDefaultVariant": {{ product.has_only_default_variant }}, "variantSelected": {{ variant | json | escape }},  "inventory_management": {{ variant.inventory_management | json | escape  }}, "inventory_policy": {{ variant.inventory_policy | json | escape }}, "inventoryQuantity": {{ variant.inventory_quantity | default: 0 }}, "quantity": 1, "formId": "{{ product_form_id }}" }'
+      >
+        <script gp-data type="application/json">{"variantSelected": {{ variant | json }}, "quantity": 1, "productUrl":{{ product.url | json }}, "productHandle":{{ product.handle | json }}, "collectionUrl": {{ collection.url | json }}, "collectionHandle": {{ collection.handle | json }}}</script>
+        <product-form class="product-form">
+          {%- form 'product', product, id: product_form_id, class: 'form contents', data-type: 'add-to-cart-form', autocomplete: 'off'  -%}
+            <input type="hidden" name="id" value="{{ variant.id }}" />
+            <input type="hidden" name="quantity" value="{{ quantity }}" />
+            <button type="submit" onclick="return false;" style="display:none;"></button>
+            
+    
+
+    
+
+    
+    <gp-row
+      data-id="gAKXxRUB5U-row" id="gAKXxRUB5U" data-same-height-subgrid-container
+      class="gAKXxRUB5U gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:solid;--bw:2px 2px 2px 2px;--bc:#ECECEC;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:32px;--rg:32px;--rg-mobile:16px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:600px;--bgc:transparent;--bgi:url();--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"color":"transparent","type":"color"}},"uid":"gAKXxRUB5U"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gDGdeW1mL3 gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gjj3WEzX2M"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:center"
+      class="gp-group/image gp-relative force-publish-1796828876356 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gjj3WEzX2M"
+    >
+      <a
+        href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-mx50-robot-aspirapolvere-lavapavimenti" target="_self" title
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <picture style="border-radius:inherit" class="gp-contents">
+      
+      
+      
+      <img
+        
+        src="{{ section.settings.ggjj3WEzX2M_srcSet_desktop_src }}" srcset="{{ section.settings.ggjj3WEzX2M_srcSet_desktop_src | append: '?width=480' | replace: '?', '&' | replace_first: '&', '?' }} 768w, {{ section.settings.ggjj3WEzX2M_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1024w, {{ section.settings.ggjj3WEzX2M_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1440w" sizes="(max-width: 1024px) 50vw, 100vw" loading="lazy" fetchpriority="low"
+        alt=""
+        width="100%"
+        style="--aspect:auto;--aspect-tablet:auto;--aspect-mobile:auto;--objf:cover;--w:100%;--w-tablet:100%;--w-mobile:100%;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:transparent;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--radiusType:rounded;--shadow:none"
+        class="gp-inline-block gp-w-full gp-max-w-full"
+      />
+    
+    </picture>
+  
+      </a>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gZVId7FPTe gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--pl:var(--g-s-s);--pr:var(--g-s-s);--mb-mobile:var(--g-s-s);--pl-mobile:0px;--pr-mobile:0px" class="gdBp6S7wdq ">
+      {% unless product %}<p>{{ 'gempages.ProductTitle.product_not_found' | t }}</p>{% else %}
+      <gp-product-title>
+        <script gp-data type="application/json">{"setting":{"linkProduct":true},"uid":"gdBp6S7wdq"}</script>
+        <a href="{{ product.url }}" title="{{ product.title }}" class="gp-product-title-link-wrapper">
+            
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gdBp6S7wdq"
+      class="gdBp6S7wdq"
+      style="--dynamic-source-color:#F4F4F4"
+    >
+      <div  >
+        <h3
+          data-gp-text
+          class="gp-g-subheading-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ta:center;--ta-mobile:center;--line-clamp:2;--line-clamp-tablet:2;--line-clamp-mobile:0;--c:#ECECEC;--size:16px;--size-tablet:18px;--size-mobile:16px;--weight:bold;word-break:break-word;overflow:hidden"
+        >
+          {{ product.title }}
+        </h3>
+      </div>
+    </div>
+    
+            </a>
+      </gp-product-title>
+      {%- unless gp_script_gp_product_title_v7_5_js -%}{%- assign gp_script_gp_product_title_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-title-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    {% endunless %}
+      </div>
+    
+
+    
+
+    
+    <gp-row
+      data-id="gUdTIAIlzV" id="gUdTIAIlzV" data-same-height-subgrid-container
+      class="gUdTIAIlzV gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--mb-mobile:0px;--mb-tablet:0px;--cg:11px;--rg:0px;--gtc:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--h:auto;--pc:center"
+    >
+      <script gp-data type="application/json">{"background":{},"uid":"gUdTIAIlzV"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gk8zLYDhqt gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g60UQKfr0h"
+      class="g60UQKfr0h"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:27px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.gg60UQKfr0h_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gMTL57vZWA gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g1DcclTdRc"
+      class="g1DcclTdRc"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.gg1DcclTdRc_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    
+
+    
+
+    
+    <gp-row
+      data-id="g8fVG_nFDX" id="g8fVG_nFDX" data-same-height-subgrid-container
+      class="g8fVG_nFDX gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--mb:var(--g-s-s);--pt:1px;--pl:1px;--pb:1px;--pr:1px;--pt-tablet:1px;--pl-tablet:1px;--pb-tablet:1px;--pr-tablet:1px;--pt-mobile:1px;--pl-mobile:1px;--pb-mobile:1px;--pr-mobile:1px;--d:grid;--d-tablet:grid;--d-mobile:grid;--bs:solid;--bw:3px 3px 3px 3px;--bc:#FFFFFF;--shadow:none;--op:100%;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:8px;--rg:0px;--gtc:minmax(0, 7fr) minmax(0, 5fr);--w:400px;--h:auto;--of:hidden;--of-tablet:hidden;--of-mobile:hidden;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"type":"color","color":"#00000000","image":{"src":"","width":0,"height":0},"size":"cover","position":{"x":50,"y":50},"repeat":"no-repeat","attachment":"scroll","preload":false}},"uid":"g8fVG_nFDX"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g36DmcGMS0 gp-relative gp-flex gp-flex-col"
+    >
+      <div
+      data-same-height-display-contents
+      
+      class="gyGcsgnr8a gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gOZhZ0HqSR"
+      class="gOZhZ0HqSR"
+      style="--ta:center;--mt:0px;--ml:0px;--mb:0px;--mr:0px;--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--op:100%;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:center">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:16px;--size-tablet:16px;--size-mobile:16px;--lh:150%;--lh-tablet:180%;--lh-mobile:180%;--ls:normal;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pl:0px;--pr:0px;--pt:0px;--pb:0px;overflow:hidden"
+        >
+          {{ section.settings.ggOZhZ0HqSR_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gksYiZCeUB gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--op:100%" class="g1llqSoRlM ">
+      
+    <gp-coupon data-id="g1llqSoRlM" data-active="false" gp-setting='{"defaultLabel":"{{ section.settings.gg1llqSoRlM_defaultLabel }}","clickedLabel":"{{ section.settings.gg1llqSoRlM_clickedLabel }}","copyContent":"XMAS190","uid":"g1llqSoRlM","enableTextStyle":true}' class="gp-coupon [&_button]:data-[active=true]:!gp-bg-[#2C934E]">
+    <style>.gp-coupon[data-active="true"] .g1llqSoRlM::before {
+        ;
+        ;
+        box-shadow:  !important;
+      }
+      .gp-coupon[data-active="true"] .g1llqSoRlM {
+        ;
+        box-shadow:  !important;
+      }.gp-coupon[data-active="true"] button {
+  background-color: #2C934E !important;
+}</style>
+    
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--ta:left" >
+        <style>[data-id="g1llqSoRlM"].gp-button-base::before, [data-id="g1llqSoRlM-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      
+  
+    }
+  
+      
+  [data-id="g1llqSoRlM"]:hover::before, [data-id="g1llqSoRlM-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="g1llqSoRlM-interaction" dataId="g1llqSoRlM-interaction" data-state="idle" aria-label="Copia"
+          
+          type="button"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:8px;--pr:8px;--pt:8px;--pb:8px;--pl-mobile:6px;--pr-mobile:6px;--pt-mobile:6px;--pb-mobile:6px;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--hvr-bblr:20px;--hvr-bbrr:20px;--hvr-btlr:20px;--hvr-btrr:20px;--bg:#C5453F;--hvr-bg:var(--g-c-highlight, highlight);--c:var(--g-c-text-3, text-3);--size:16px;--size-tablet:16px;--size-mobile:10px"
+          class="g1llqSoRlM gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" data-id="508414808601461096"><path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32Zm-8,128H176V88a8,8,0,0,0-8-8H96V48H208Z"></path></svg>
+    </span>
+  
+          
+    <span
+      data-gp-text
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gg1llqSoRlM_defaultLabel }}
+    </span>
+        </div>
+        
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-coupon>
+    {%- unless gp_script_gp_coupon_v7_5_js -%}{%- assign gp_script_gp_coupon_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-coupon-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    {%- assign total_combinations = 1 -%}
+    {% for option in product.options_with_values %}{%- assign total_combinations = total_combinations | times: option.values.size -%}{% endfor %}
+    {%- liquid
+      assign inventory_quantity = variant.inventory_quantity | default: 0
+      assign is_in_stock = variant.available
+    -%}
+    <gp-product-button
+      
+      gp-data-wrapper="true"
+      gp-href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-mx50-robot-aspirapolvere-lavapavimenti"
+      class="gp-product-button"
+      gp-label-out-of-stock="{{ section.settings.gg56WQ2HzHs_outOfStockLabel }}"
+      gp-label-unavailable="{{ section.settings.gg56WQ2HzHs_unavailableLabel }}"
+      data-variant-selection-required-message="{{ section.settings.gg56WQ2HzHs_variantSelectionRequiredMessage | escape }}"
+      gp-enable-third-partycart="{{shop.metafields.GEMPAGES.enableThirdPartyCart}}"
+      gp-error-message="{{ section.settings.gg56WQ2HzHs_errorMessage | escape }}"
+      gp-success-message="{{ section.settings.gg56WQ2HzHs_successMessage | escape }}"
+      gp-data="go-to-url"
+      data-variant-selection-required-message="{{ section.settings.gg56WQ2HzHs_variantSelectionRequiredMessage }}"
+    >
+      <script gp-data type="application/json">{"styles":{"errorTypo":{"attrs":{"color":"error"},"type":"paragraph-2"},"successTypo":{"attrs":{"color":"success"},"type":"paragraph-2"}},"setting":{"errorType":"built-in","actionEffect":"go-to-url","enableMessage":true,"label":"<span style=&quot;background-color:rgba(0,0,0,0);color:#FFFFFF;&quot;><strong>Acquista ora</strong></span>","outOfStockLabel":"Out of stock","customURL":{"link":"/products/ultenic-mx50-robot-aspirapolvere-lavapavimenti","target":"_self"}},"variantID":"{{variant.id}}","inStock":"{{variant.available}}","totalVariant":"{{total_combinations}}"}</script>
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% unless variant.available %} !gp-hidden {% endunless %}">
+        <style>[data-id="g56WQ2HzHs"].gp-button-base::before, [data-id="g56WQ2HzHs-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: #121212;
+  
+    
+      border-bottom-left-radius: 80px;
+      border-bottom-right-radius: 80px;
+      border-top-left-radius: 80px;
+      border-top-right-radius: 80px;
+      
+  
+    }
+  
+      
+  [data-id="g56WQ2HzHs"]:hover::before, [data-id="g56WQ2HzHs-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="g56WQ2HzHs" dataId="g56WQ2HzHs" data-state="idle" aria-label="Acquista ora"
+          name="add" gp-data-hidden="{% unless variant.available %}true{% endunless %}"
+          type="submit"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bblr:80px;--bbrr:80px;--btlr:80px;--btrr:80px;--hvr-bblr:80px;--hvr-bbrr:80px;--hvr-btlr:80px;--hvr-btrr:80px;--hvr-bg:var(--g-c-highlight, highlight);--bg:#CC3024;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-button-atc tcustomizer-submit-button g56WQ2HzHs gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1 undefined"
+        >
+        
+  <svg
+    class="gp-invisible gp-absolute gp-h-5 gp-w-5 group-data-[state=loading]:gp-animate-spin group-data-[state=loading]:gp-visible"
+    xmlns="http://www.w3.org/2000/svg"
+    fill="none"
+    viewBox="0 0 24 24"
+  >
+    <circle
+      class="gp-opacity-25"
+      cx="12"
+      cy="12"
+      r="10"
+      stroke="currentColor"
+      stroke-width="4"
+    ></circle>
+    <path
+      class="gp-opacity-75"
+      fill="currentColor"
+      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+    ></path>
+  </svg>
+
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gg56WQ2HzHs_label }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% if variant.available %} !gp-hidden {% endif %}">
+        <style>[data-id="g56WQ2HzHs-sold-out"].gp-button-base::before, [data-id="g56WQ2HzHs-sold-out-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+  
+    }
+  
+      
+  [data-id="g56WQ2HzHs-sold-out"]:hover::before, [data-id="g56WQ2HzHs-sold-out-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="g56WQ2HzHs-sold-out" dataId="g56WQ2HzHs-sold-out" data-state="idle" aria-label="{{ section.settings.gg56WQ2HzHs_outOfStockLabel }}"
+          gp-data-hidden="{% if variant.available %}true{% endif %}"
+          type="button"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bg:#B7B7B7;--hvr-bg:#B7B7B7;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-cursor-default gp-opacity-30 btn-disabled gp-button-sold-out g56WQ2HzHs-sold-out gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30  gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gg56WQ2HzHs_outOfStockLabel }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-product-button>
+    {%- unless gp_script_gp_product_button_v7_5_js -%}{%- assign gp_script_gp_product_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+          {%- endform -%}
+        </product-form>
+      </gp-product>
+      {%- assign product = gpBkProduct -%}
+    {% else %}
+      <div class="gp-text-center">{{ 'gempages.Product.product_not_found' | t }}</div>
+    {% endif %}
+    {%- unless gp_script_gp_product_v7_5_js -%}{%- assign gp_script_gp_product_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gEYG5JXzpe gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+      {%- assign gpBkProduct = product -%}
+      
+      {%- liquid
+        if request.page_type == 'product'
+          if 'static' == 'static'
+            if '7804309045434' == 'latest'
+              paginate collections.all.products by 100000
+                assign product = collections.all.products | sort: 'created_at' | reverse | first
+              endpaginate
+            else
+              assign product = all_products['ultenic-d10-robot-aspirapolvere-lavapavimenti']
+              assign productId = '7804309045434' | times: 1
+              if product == empty or product == null
+                paginate collections.all.products by 100000
+                  for item in collections.all.products
+                    if item.id == productId
+                      assign product = item
+                    endif
+                  endfor
+                endpaginate
+              endif
+            endif
+          endif
+        else
+          if '7804309045434' == 'latest'
+            paginate collections.all.products by 100000
+              assign product = collections.all.products | sort: 'created_at'| reverse | first
+            endpaginate
+          else
+            assign product = all_products['ultenic-d10-robot-aspirapolvere-lavapavimenti']
+            assign productId = '7804309045434' | times: 1
+            if product == empty or product == null
+              paginate collections.all.products by 100000
+                for item in collections.all.products
+                  if item.id == productId
+                    assign product = item
+                  endif
+                endfor
+              endpaginate
+            endif
+          endif
+        endif
+      -%}
+    
+    
+    {% if product != empty and product != null %}
+      
+      {%- assign initVariantId =  -%}
+      {%- assign product_form_id = 'product-form-' | append: "g3LYkVvn3x" -%}
+      {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%-if productSelectedVariant == empty or productSelectedVariant == null -%}
+        {%- assign productSelectedVariant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {%-if variant == empty or variant == null -%}
+        {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- endif -%}
+      {% unless isSettingSameHeightProductList %}
+        {%- assign isSettingSameHeightProductList = false -%}
+      {% endunless %}
+    
+      <gp-product
+        data-uid="g3LYkVvn3x"
+        data-id="g3LYkVvn3x"
+        
+        
+        gp-context='{"productId": {{ product.id }}, "preSelectedOptionIds": [], "isSyncProduct": "true", "hasPreSelected": false, "hasOnlyDefaultVariant": {{ product.has_only_default_variant }}, "variantSelected": {{ variant | json | escape }},  "inventory_management": {{ variant.inventory_management | json | escape  }}, "inventory_policy": {{ variant.inventory_policy | json | escape }}, "inventoryQuantity": {{ variant.inventory_quantity | default: 0 }}, "quantity": 1, "formId": "{{ product_form_id }}" }'
+      >
+        <script gp-data type="application/json">{"variantSelected": {{ variant | json }}, "quantity": 1, "productUrl":{{ product.url | json }}, "productHandle":{{ product.handle | json }}, "collectionUrl": {{ collection.url | json }}, "collectionHandle": {{ collection.handle | json }}}</script>
+        <product-form class="product-form">
+          {%- form 'product', product, id: product_form_id, class: 'form contents', data-type: 'add-to-cart-form', autocomplete: 'off'  -%}
+            <input type="hidden" name="id" value="{{ variant.id }}" />
+            <input type="hidden" name="quantity" value="{{ quantity }}" />
+            <button type="submit" onclick="return false;" style="display:none;"></button>
+            
+    
+
+    
+
+    
+    <gp-row
+      data-id="g3LYkVvn3x-row" id="g3LYkVvn3x" data-same-height-subgrid-container
+      class="g3LYkVvn3x gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:solid;--bw:2px 2px 2px 2px;--bc:#ECECEC;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:32px;--rg:32px;--rg-mobile:16px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:600px;--bgc:transparent;--bgi:url();--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"color":"transparent","type":"color"}},"uid":"g3LYkVvn3x"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gN65U26nSe gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="graDJ6N7bW"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:center"
+      class="gp-group/image gp-relative force-publish-1796828876388 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto graDJ6N7bW"
+    >
+      <a
+        href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-d10-robot-aspirapolvere-lavapavimenti" target="_self" title
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <picture style="border-radius:inherit" class="gp-contents">
+      
+      
+      
+      <img
+        
+        src="{{ section.settings.ggraDJ6N7bW_srcSet_desktop_src }}" srcset="{{ section.settings.ggraDJ6N7bW_srcSet_desktop_src | append: '?width=480' | replace: '?', '&' | replace_first: '&', '?' }} 768w, {{ section.settings.ggraDJ6N7bW_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1024w, {{ section.settings.ggraDJ6N7bW_srcSet_desktop_src | append: '?width=1024' | replace: '?', '&' | replace_first: '&', '?' }} 1440w" sizes="(max-width: 1024px) 50vw, 100vw" loading="lazy" fetchpriority="low"
+        alt=""
+        width="100%"
+        style="--aspect:auto;--aspect-tablet:auto;--aspect-mobile:auto;--objf:cover;--w:100%;--w-tablet:100%;--w-mobile:100%;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:transparent;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--radiusType:rounded;--shadow:none"
+        class="gp-inline-block gp-w-full gp-max-w-full"
+      />
+    
+    </picture>
+  
+      </a>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="g5Y-wIWZQ9 gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--pl:var(--g-s-s);--pr:var(--g-s-s);--mb-mobile:var(--g-s-s);--pl-mobile:0px;--pr-mobile:0px" class="gHViV7OlAy ">
+      {% unless product %}<p>{{ 'gempages.ProductTitle.product_not_found' | t }}</p>{% else %}
+      <gp-product-title>
+        <script gp-data type="application/json">{"setting":{"linkProduct":true},"uid":"gHViV7OlAy"}</script>
+        <a href="{{ product.url }}" title="{{ product.title }}" class="gp-product-title-link-wrapper">
+            
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gHViV7OlAy"
+      class="gHViV7OlAy"
+      style="--dynamic-source-color:#F4F4F4"
+    >
+      <div  >
+        <h3
+          data-gp-text
+          class="gp-g-subheading-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ta:center;--ta-mobile:center;--line-clamp:2;--line-clamp-tablet:2;--line-clamp-mobile:0;--c:#ECECEC;--size:16px;--size-tablet:18px;--size-mobile:16px;--weight:bold;word-break:break-word;overflow:hidden"
+        >
+          {{ product.title }}
+        </h3>
+      </div>
+    </div>
+    
+            </a>
+      </gp-product-title>
+      {%- unless gp_script_gp_product_title_v7_5_js -%}{%- assign gp_script_gp_product_title_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-title-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    {% endunless %}
+      </div>
+    
+
+    
+
+    
+    <gp-row
+      data-id="gKbaC3DTlz" id="gKbaC3DTlz" data-same-height-subgrid-container
+      class="gKbaC3DTlz gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--mb-mobile:0px;--mb-tablet:0px;--cg:11px;--rg:0px;--gtc:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--h:auto;--pc:center"
+    >
+      <script gp-data type="application/json">{"background":{},"uid":"gKbaC3DTlz"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gL9jDWA_gI gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gEkLhTtTbA"
+      class="gEkLhTtTbA"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:27px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.ggEkLhTtTbA_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gzzFO8mj9y gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gPRJY2XeN2"
+      class="gPRJY2XeN2"
+      style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class="gp-g-paragraph-1  gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >
+          {{ section.settings.ggPRJY2XeN2_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    
+
+    
+
+    
+    <gp-row
+      data-id="g_mWmHw9Hh" id="g_mWmHw9Hh" data-same-height-subgrid-container
+      class="g_mWmHw9Hh gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+      style="--mb:var(--g-s-s);--pt:1px;--pl:1px;--pb:1px;--pr:1px;--pt-tablet:1px;--pl-tablet:1px;--pb-tablet:1px;--pr-tablet:1px;--pt-mobile:1px;--pl-mobile:1px;--pb-mobile:1px;--pr-mobile:1px;--d:grid;--d-tablet:grid;--d-mobile:grid;--bs:solid;--bw:3px 3px 3px 3px;--bc:#FFFFFF;--shadow:none;--op:100%;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--cg:8px;--rg:0px;--gtc:minmax(0, 7fr) minmax(0, 5fr);--w:400px;--h:auto;--of:hidden;--of-tablet:hidden;--of-mobile:hidden;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start"
+    >
+      <script gp-data type="application/json">{"background":{"desktop":{"type":"color","color":"#00000000","image":{"src":"","width":0,"height":0},"size":"cover","position":{"x":50,"y":50},"repeat":"no-repeat","attachment":"scroll","preload":false}},"uid":"g_mWmHw9Hh"}</script>
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="guVfPLNh9A gp-relative gp-flex gp-flex-col"
+    >
+      <div
+      data-same-height-display-contents
+      
+      class="gnXBwnxS2E gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gSOJ3Ta7ss"
+      class="gSOJ3Ta7ss"
+      style="--ta:center;--mt:0px;--ml:0px;--mb:0px;--mr:0px;--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--op:100%;--dynamic-source-color:#F4F4F4"
+    >
+      <div class="gp-flex" style="--jc:center">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:16px;--size-tablet:16px;--size-mobile:16px;--lh:150%;--lh-tablet:180%;--lh-mobile:180%;--ls:normal;--weight:bold;--c:#EEC68B;--tt:none;word-break:break-word;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pl:0px;--pr:0px;--pt:0px;--pb:0px;overflow:hidden"
+        >
+          {{ section.settings.ggSOJ3Ta7ss_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="g4WEnF0l1n gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--d:block;--d-tablet:block;--d-mobile:block;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--op:100%" class="gRmcX-X6ag ">
+      
+    <gp-coupon data-id="gRmcX-X6ag" data-active="false" gp-setting='{"defaultLabel":"{{ section.settings.ggRmcX-X6ag_defaultLabel }}","clickedLabel":"{{ section.settings.ggRmcX-X6ag_clickedLabel }}","copyContent":"XMAS70","uid":"gRmcX-X6ag","enableTextStyle":true}' class="gp-coupon [&_button]:data-[active=true]:!gp-bg-[#2C934E]">
+    <style>.gp-coupon[data-active="true"] .gRmcX-X6ag::before {
+        ;
+        ;
+        box-shadow:  !important;
+      }
+      .gp-coupon[data-active="true"] .gRmcX-X6ag {
+        ;
+        box-shadow:  !important;
+      }.gp-coupon[data-active="true"] button {
+  background-color: #2C934E !important;
+}</style>
+    
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--ta:left" >
+        <style>[data-id="gRmcX-X6ag"].gp-button-base::before, [data-id="gRmcX-X6ag-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      
+  
+    }
+  
+      
+  [data-id="gRmcX-X6ag"]:hover::before, [data-id="gRmcX-X6ag-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="gRmcX-X6ag-interaction" dataId="gRmcX-X6ag-interaction" data-state="idle" aria-label="Copia"
+          
+          type="button"
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:8px;--pr:8px;--pt:8px;--pb:8px;--pl-mobile:6px;--pr-mobile:6px;--pt-mobile:6px;--pb-mobile:6px;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--hvr-bblr:20px;--hvr-bbrr:20px;--hvr-btlr:20px;--hvr-btrr:20px;--bg:#C5453F;--hvr-bg:var(--g-c-highlight, highlight);--c:var(--g-c-text-3, text-3);--size:16px;--size-tablet:16px;--size-mobile:10px"
+          class="gRmcX-X6ag gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+    <span
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word;--mr:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      class="gp-button-icon gp-z-1 gp-inline-flex gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]:gp-invisible [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+    >
+      <svg height="20" width="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" data-id="508414808601461096"><path fill="currentColor" strokelinecap="round" strokelinejoin="round" d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32Zm-8,128H176V88a8,8,0,0,0-8-8H96V48H208Z"></path></svg>
+    </span>
+  
+          
+    <span
+      data-gp-text
+      style="--size:16px;--size-tablet:16px;--size-mobile:10px;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.ggRmcX-X6ag_defaultLabel }}
+    </span>
+        </div>
+        
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-coupon>
+    {%- unless gp_script_gp_coupon_v7_5_js -%}{%- assign gp_script_gp_coupon_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-coupon-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    {%- assign total_combinations = 1 -%}
+    {% for option in product.options_with_values %}{%- assign total_combinations = total_combinations | times: option.values.size -%}{% endfor %}
+    {%- liquid
+      assign inventory_quantity = variant.inventory_quantity | default: 0
+      assign is_in_stock = variant.available
+    -%}
+    <gp-product-button
+      
+      gp-data-wrapper="true"
+      gp-href="{{ request.origin }}{{ routes.root_url | split: '/' | join: '/' }}/products/ultenic-d10-robot-aspirapolvere-lavapavimenti"
+      class="gp-product-button"
+      gp-label-out-of-stock="{{ section.settings.gg1eI_G5xDf_outOfStockLabel }}"
+      gp-label-unavailable="{{ section.settings.gg1eI_G5xDf_unavailableLabel }}"
+      data-variant-selection-required-message="{{ section.settings.gg1eI_G5xDf_variantSelectionRequiredMessage | escape }}"
+      gp-enable-third-partycart="{{shop.metafields.GEMPAGES.enableThirdPartyCart}}"
+      gp-error-message="{{ section.settings.gg1eI_G5xDf_errorMessage | escape }}"
+      gp-success-message="{{ section.settings.gg1eI_G5xDf_successMessage | escape }}"
+      gp-data="go-to-url"
+      data-variant-selection-required-message="{{ section.settings.gg1eI_G5xDf_variantSelectionRequiredMessage }}"
+    >
+      <script gp-data type="application/json">{"styles":{"errorTypo":{"attrs":{"color":"error"},"type":"paragraph-2"},"successTypo":{"attrs":{"color":"success"},"type":"paragraph-2"}},"setting":{"errorType":"built-in","actionEffect":"go-to-url","enableMessage":true,"label":"<span style=&quot;background-color:rgba(0,0,0,0);color:#FFFFFF;&quot;><strong>Acquista ora</strong></span>","outOfStockLabel":"Out of stock","customURL":{"link":"/products/ultenic-d10-robot-aspirapolvere-lavapavimenti","target":"_self"}},"variantID":"{{variant.id}}","inStock":"{{variant.available}}","totalVariant":"{{total_combinations}}"}</script>
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% unless variant.available %} !gp-hidden {% endunless %}">
+        <style>[data-id="g1eI_G5xDf"].gp-button-base::before, [data-id="g1eI_G5xDf-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: #121212;
+  
+    
+      border-bottom-left-radius: 80px;
+      border-bottom-right-radius: 80px;
+      border-top-left-radius: 80px;
+      border-top-right-radius: 80px;
+      
+  
+    }
+  
+      
+  [data-id="g1eI_G5xDf"]:hover::before, [data-id="g1eI_G5xDf-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="g1eI_G5xDf" dataId="g1eI_G5xDf" data-state="idle" aria-label="Acquista ora"
+          name="add" gp-data-hidden="{% unless variant.available %}true{% endunless %}"
+          type="submit"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bblr:80px;--bbrr:80px;--btlr:80px;--btrr:80px;--hvr-bblr:80px;--hvr-bbrr:80px;--hvr-btlr:80px;--hvr-btrr:80px;--hvr-bg:var(--g-c-highlight, highlight);--bg:#CC3024;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-button-atc tcustomizer-submit-button g1eI_G5xDf gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 gp-g-paragraph-1 undefined"
+        >
+        
+  <svg
+    class="gp-invisible gp-absolute gp-h-5 gp-w-5 group-data-[state=loading]:gp-animate-spin group-data-[state=loading]:gp-visible"
+    xmlns="http://www.w3.org/2000/svg"
+    fill="none"
+    viewBox="0 0 24 24"
+  >
+    <circle
+      class="gp-opacity-25"
+      cx="12"
+      cy="12"
+      r="10"
+      stroke="currentColor"
+      stroke-width="4"
+    ></circle>
+    <path
+      class="gp-opacity-75"
+      fill="currentColor"
+      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+    ></path>
+  </svg>
+
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gg1eI_G5xDf_label }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+      
+    <gp-button
+      
+      class="gp-flex gp-flex-col"
+    >
+      <script gp-data type="application/json">{}</script>
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-s);--ta:left" class="{% if variant.available %} !gp-hidden {% endif %}">
+        <style>[data-id="g1eI_G5xDf-sold-out"].gp-button-base::before, [data-id="g1eI_G5xDf-sold-out-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    
+    
+  
+    }
+  
+      
+  [data-id="g1eI_G5xDf-sold-out"]:hover::before, [data-id="g1eI_G5xDf-sold-out-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="g1eI_G5xDf-sold-out" dataId="g1eI_G5xDf-sold-out" data-state="idle" aria-label="{{ section.settings.gg1eI_G5xDf_outOfStockLabel }}"
+          gp-data-hidden="{% if variant.available %}true{% endif %}"
+          type="button"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bg:#B7B7B7;--hvr-bg:#B7B7B7;--c:var(--g-c-text-3, text-3);--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold"
+          class="gp-cursor-default gp-opacity-30 btn-disabled gp-button-sold-out g1eI_G5xDf-sold-out gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30  gp-g-paragraph-1"
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--size:17px;--size-tablet:16px;--size-mobile:14px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gg1eI_G5xDf_outOfStockLabel }}
+    </span>
+        </div>
+        
+    
+    
+  
+        </button>
+      </div>
+      {%- unless gp_script_gp_button_v7_5_js -%}{%- assign gp_script_gp_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+    </gp-button>
+  
+    </gp-product-button>
+    {%- unless gp_script_gp_product_button_v7_5_js -%}{%- assign gp_script_gp_product_button_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+          {%- endform -%}
+        </product-form>
+      </gp-product>
+      {%- assign product = gpBkProduct -%}
+    {% else %}
+      <div class="gp-text-center">{{ 'gempages.Product.product_not_found' | t }}</div>
+    {% endif %}
+    {%- unless gp_script_gp_product_v7_5_js -%}{%- assign gp_script_gp_product_v7_5_js = true -%}<script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>{%- endunless -%}
+  
+    </div>
+
+      
+    </gp-row>
+  
+  

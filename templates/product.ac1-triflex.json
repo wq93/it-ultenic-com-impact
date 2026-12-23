@@ -42,6 +42,23 @@
             "show_taxes_notice": false
           }
         },
+        "klarna_on_site_messaging_app_block_iFNUyh": {
+          "type": "shopify://apps/klarna-promotional-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "paypal_payments_studio_paypal_messaging_dBDxPX": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-messaging/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "font_size": 14,
+            "letter_spacing": 0
+          }
+        },
         "liquid_wwX9ar": {
           "type": "liquid",
           "disabled": true,
@@ -109,6 +126,18 @@
             "payment_button_text_color": ""
           }
         },
+        "paypal_payments_studio_paypal_product_button_6wEQpA": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-product-button/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "hide_button": false,
+            "button_color": "default",
+            "button_shape": "default",
+            "font_size": 14,
+            "letter_spacing": 0,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
         "associated_products_Tr3AzC": {
           "type": "associated_products",
           "settings": {
@@ -146,6 +175,8 @@
         "text_eqLnci",
         "judge_me_reviews_preview_badge_WHkrFJ",
         "price_8CPnxk",
+        "klarna_on_site_messaging_app_block_iFNUyh",
+        "paypal_payments_studio_paypal_messaging_dBDxPX",
         "liquid_wwX9ar",
         "payment_terms",
         "separator",
@@ -155,6 +186,7 @@
         "liquid_U74bFz",
         "klip_coupons_klip_app_section_product_prBrdW",
         "buy_buttons",
+        "paypal_payments_studio_paypal_product_button_6wEQpA",
         "associated_products_Tr3AzC",
         "boostly_product_page_enhancer_benifit_boxes_XqtRnp"
       ],
@@ -880,7 +912,7 @@
         "enable_parallax": false,
         "image_size": "auto",
         "image": "shopify://shop_images/3-1_92e93dbd-4e13-4a20-bade-617092b97fb8.jpg",
-        "mobile_image": "shopify://shop_images/3-3_ece63aba-9ab8-4333-828d-878387b2912c.jpg",
+        "mobile_image": "shopify://shop_images/3-1_868a6c6a-6ed8-4aa9-80ed-da2f932b57b8.jpg",
         "mobile_text_position": "place-self-center text-center",
         "desktop_text_position": "sm:place-self-center-start sm:text-start",
         "text_color": "#ffffff",
@@ -1208,7 +1240,7 @@
             "title": "Manuale d'uso",
             "heading_tag": "h4",
             "content": "",
-            "link_url": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/IT_MX50.pdf?v=1776757699",
+            "link_url": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/d.AC1_TriFlex_V1.11.pdf?v=1779093624",
             "link_text": "Scaricamento",
             "link_style": "link"
           }
@@ -1322,6 +1354,7 @@
         "values_znrMYk",
         "values_jj4hBm"
       ],
+      "disabled": true,
       "name": "Comparison table",
       "settings": {
         "navigation_name": "",
@@ -1356,7 +1389,7 @@
       "type": "featured-collection",
       "settings": {
         "navigation_name": "",
-        "collection": "t20-pro-accessori",
+        "collection": "ac1-triflex-accessori",
         "products": [],
         "full_width": true,
         "stack_products": false,
@@ -1460,6 +1493,9 @@
             "r_wapper": "",
             "r_max_width": 1920,
             "r_padding_block": 0,
+            "layout": "",
+            "layout_tablet": "",
+            "layout_mobile": "",
             "one_col_on_mobile": false,
             "hide_write_review_from": false,
             "hide_title_image_form": false
@@ -1473,12 +1509,32 @@
             "show_shop_reviews": false,
             "empty_state": "empty_widget"
           }
+        },
+        "firework_shoppable_video_ugc_firework_pro_embed_product_7raiPX": {
+          "type": "shopify://apps/firework-shoppable-video-ugc/blocks/firework-pro-embed-product/347a2e4c-f5cb-410d-8354-490d1e80558c",
+          "settings": {
+            "match_videos": true,
+            "embedConfigId": "5ndV6g_efc",
+            "enable_seo": true
+          }
         }
       },
       "block_order": [
         "ryviu_reviews_qa_ryviu_product_reviews_YgnfQK",
-        "judge_me_reviews_review_widget_jRjzEY"
+        "judge_me_reviews_review_widget_jRjzEY",
+        "firework_shoppable_video_ugc_firework_pro_embed_product_7raiPX"
       ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "17822008165a06b1ab": {
+      "type": "apps",
       "settings": {
         "full_width": true,
         "remove_vertical_spacing": false,
@@ -1511,6 +1567,7 @@
     "comparison_table_PmXpUB",
     "featured_collection_aNFY8q",
     "faq_XVCfzE",
-    "17436486658a4f2688"
+    "17436486658a4f2688",
+    "17822008165a06b1ab"
   ]
 }

@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "context": {
+    "market": "it"
+  },
+  "parent": "product.MX50.json",
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "judge_me_reviews_preview_badge_WHkrFJ": {
+          "disabled": true,
+          "settings": {}
+        },
+        "liquid_7g6mTN": {
+          "type": "liquid",
+          "name": "Code",
+          "disabled": false,
+          "settings": {
+            "liquid": "<campaign-coupon-copy-v4>\n  {% render 'campaign-coupon', campaign_product: product %}\n  <div data-ticket-comparisons hidden>\n    {%- for variant in product.variants -%}\n      <span data-ticket-variant=\"{{ variant.id }}\"\n        data-ticket-price=\"{{ variant.price | money | strip_html | escape }}\"\n        {% if variant.compare_at_price and variant.compare_at_price > variant.price %}\n          data-ticket-compare=\"{{ variant.compare_at_price | money | strip_html | escape }}\"\n        {% endif %}></span>\n    {%- endfor -%}\n  </div>\n</campaign-coupon-copy-v4>\n\n<style>\n  campaign-coupon-copy-v4 {\n    display: contents;\n  }\n\n  campaign-coupon-copy-v4 [data-ticket-comparisons],\n  campaign-coupon-copy-v4 .campaign-coupon__note,\n  campaign-coupon-copy-v4 .campaign-coupon__prices + p.campaign-coupon__small {\n    display: none;\n  }\n\n  campaign-coupon-copy-v4 .campaign-coupon__frame[data-ticket-torn]::before {\n    clip-path: inset(0 0 0 var(--ticket-stub));\n  }\n\n  campaign-coupon-copy-v4 .campaign-coupon__frame[data-ticket-torn] > .campaign-coupon__stub {\n    visibility: hidden;\n  }\n\n  @container campaign-coupon (max-width: 22rem) {\n    campaign-coupon-copy-v4 .campaign-coupon__frame[data-ticket-torn]::before {\n      grid-column: 1 / -1;\n      grid-row: 2 / 3;\n      clip-path: none;\n    }\n  }\n\n  @media (prefers-reduced-motion: no-preference) {\n    campaign-coupon-copy-v4 .campaign-coupon__frame[data-ticket-torn] > .campaign-coupon__stub {\n      --ticket-pull: translate(-24px, 8px) rotate(-8deg);\n      animation: campaign-coupon-product-ticket-tear 420ms ease-out both;\n    }\n\n    @container campaign-coupon (max-width: 22rem) {\n      campaign-coupon-copy-v4 .campaign-coupon__frame[data-ticket-torn] > .campaign-coupon__stub {\n        --ticket-pull: translateY(-20px) rotate(-3deg);\n      }\n    }\n  }\n\n  @keyframes campaign-coupon-product-ticket-tear {\n    from {\n      transform: none;\n      opacity: 1;\n      visibility: visible;\n    }\n\n    to {\n      transform: var(--ticket-pull);\n      opacity: 0;\n      visibility: hidden;\n    }\n  }\n  campaign-coupon-copy-v4 .coupon-copy-controls {\n    display: flex;\n    flex-wrap: wrap;\n    justify-content: center;\n    align-items: stretch;\n    gap: 0.4rem;\n    margin: 0.55rem auto 0;\n  }\n\n  campaign-coupon-copy-v4 .coupon-copy-controls code {\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    max-width: 100%;\n    min-height: 44px;\n    box-sizing: border-box;\n    padding: 0.35rem 0.75rem;\n    border: 1px dashed currentColor;\n    border-radius: 0.35rem;\n    background: var(--ticket-highlight, #f8edda);\n    color: var(--ticket-ink, #541e2d);\n    font: 800 1rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;\n    overflow-wrap: anywhere;\n    white-space: pre-wrap;\n    user-select: all;\n  }\n\n  campaign-coupon-copy-v4 .coupon-copy-controls > button.coupon-copy-button {\n    appearance: none;\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    min-height: 44px;\n    max-width: 100%;\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0.4rem 0.85rem;\n    border: 1px solid var(--ticket-edge, #75172c);\n    border-radius: 0.35rem;\n    background: var(--ticket-edge, #75172c);\n    color: #fff;\n    font: inherit;\n    font-weight: 750;\n    line-height: 1.2;\n    text-align: center;\n    cursor: pointer;\n  }\n\n  campaign-coupon-copy-v4 .coupon-copy-controls > button.coupon-copy-button:focus-visible {\n    outline: 2px solid var(--ticket-edge, #75172c);\n    outline-offset: 3px;\n  }\n</style>\n\n<script>\n  if (!customElements.get('campaign-coupon-copy-v4')) {\n    const labels = {\n      fr: ['Copier', 'Code copié. Collez-le dans le panier ou au paiement.', 'Copiez le code affiché manuellement.', 'Attendez la mise à jour de la variante.', 'Copié'],\n      de: ['Kopieren', 'Code kopiert. Im Warenkorb oder an der Kasse einfügen.', 'Kopiere den angezeigten Code manuell.', 'Warte, bis die Variante aktualisiert wurde.', 'Kopiert'],\n      it: ['Copia', 'Codice copiato. Incollalo nel carrello o al checkout.', 'Copia manualmente il codice mostrato.', 'Attendi l’aggiornamento della variante.', 'Copiato'],\n      es: ['Copiar', 'Código copiado. Pégalo en el carrito o al pagar.', 'Copia manualmente el código que se muestra.', 'Espera a que se actualice la variante.', 'Copiado'],\n      en: ['Copy', 'Code copied. Paste it in the cart or at checkout.', 'Copy the displayed code manually.', 'Wait for the selected option to update.', 'Copied']\n    };\n\n    customElements.define('campaign-coupon-copy-v4', class extends HTMLElement {\n      connectedCallback() {\n        this.addEventListener('click', this.onCopy);\n        this.observer = new MutationObserver(this.updateButtons);\n        this.observer.observe(this, { childList: true, subtree: true });\n        this.updateButtons();\n      }\n\n      disconnectedCallback() {\n        this.removeEventListener('click', this.onCopy);\n        this.observer.disconnect();\n      }\n\n      get labels() {\n        const lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];\n        return labels[lang] || labels.en;\n      }\n\n      updateButtons = () => {\n        const variantPrices = new Map(\n          Array.from(this.querySelectorAll('[data-ticket-comparisons] [data-ticket-variant]'),\n            entry => [entry.dataset.ticketVariant, entry.dataset])\n        );\n        for (const card of this.querySelectorAll('campaign-coupon-card[data-variant-id]')) {\n          const amount = card.querySelector('.campaign-coupon__prices > .campaign-coupon__small');\n          const prices = variantPrices.get(card.dataset.variantId);\n          if (!amount || !prices || amount.dataset.ticketPriceVariant === card.dataset.variantId) continue;\n\n          const value = document.createElement(prices.ticketCompare ? 's' : 'span');\n          value.textContent = prices.ticketCompare || prices.ticketPrice;\n          amount.dataset.ticketPriceVariant = card.dataset.variantId;\n          amount.replaceChildren(value);\n        }\n\n        for (const link of this.querySelectorAll('.campaign-coupon__frame [data-coupon-apply]')) {\n          const code = link.dataset.couponApply?.trim();\n          if (!code) continue;\n\n          const controls = document.createElement('div');\n          controls.className = 'coupon-copy-controls';\n          const value = document.createElement('code');\n          value.textContent = code;\n          const button = document.createElement('button');\n          button.type = 'button';\n          button.className = 'coupon-copy-button';\n          button.dataset.ticketCopy = code;\n          button.textContent = this.labels[0];\n\n          controls.append(value, button);\n          link.replaceWith(controls);\n        }\n      };\n\n      async copyText(code, button) {\n        try {\n          await navigator.clipboard.writeText(code);\n          return true;\n        } catch {\n          if (!button.isConnected || typeof document.execCommand !== 'function') return false;\n\n          const field = document.createElement('textarea');\n          field.value = code;\n          field.readOnly = true;\n          field.style.cssText = 'position:fixed;inset:0 auto auto 0;opacity:0;pointer-events:none';\n          try {\n            document.body.append(field);\n            field.select();\n            field.setSelectionRange(0, code.length);\n            return document.execCommand('copy');\n          } catch {\n            return false;\n          } finally {\n            field.remove();\n            if (button.isConnected) button.focus({ preventScroll: true });\n          }\n        }\n      }\n\n      onCopy = async event => {\n        const button = event.target.closest('button[data-ticket-copy]');\n        if (!button || !this.contains(button)) return;\n        const frame = button.closest('.campaign-coupon__frame');\n        const card = button.closest('campaign-coupon-card');\n        const notice = frame?.querySelector('[data-coupon-return]');\n        if (!card || !notice) return;\n\n        const variant = card.currentVariant?.();\n        if (card.getAttribute('aria-busy') === 'true' ||\n            (typeof card.currentVariant === 'function' &&\n             (!variant?.available || String(variant.id) !== card.dataset.variantId))) {\n          notice.textContent = this.labels[3];\n          notice.hidden = false;\n          return;\n        }\n\n        const copied = await this.copyText(button.dataset.ticketCopy, button);\n        if (!button.isConnected) return;\n        button.textContent = this.labels[copied ? 4 : 0];\n        if (copied) frame.setAttribute('data-ticket-torn', '');\n        notice.textContent = this.labels[copied ? 1 : 2];\n        notice.hidden = false;\n      };\n    });\n  }\n</script>"
+          }
+        },
+        "klip_coupons_klip_app_section_product_prBrdW": {
+          "disabled": true,
+          "settings": {}
+        },
+        "paypal_payments_studio_paypal_messaging_cPXD4c": {
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "badges",
+        "title",
+        "text_aMFqMA",
+        "judge_me_reviews_preview_badge_WHkrFJ",
+        "price_8CPnxk",
+        "klarna_on_site_messaging_app_block_XGHQJi",
+        "paypal_payments_studio_paypal_messaging_cPXD4c",
+        "liquid_wwX9ar",
+        "payment_terms",
+        "separator",
+        "description",
+        "variant_picker",
+        "text_qjnmrW",
+        "liquid_U74bFz",
+        "liquid_7g6mTN",
+        "klip_coupons_klip_app_section_product_prBrdW",
+        "buy_buttons",
+        "paypal_payments_studio_paypal_product_button_LFbGaQ",
+        "associated_products_Tr3AzC",
+        "boostly_product_page_enhancer_benifit_boxes_XqtRnp"
+      ]
+    }
+  }
+}

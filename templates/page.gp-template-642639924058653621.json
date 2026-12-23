@@ -1,0 +1,120 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_642639924092208053": {
+      "settings": {
+        "checksum": "41594b720754465db97a6c2099dc0020dd8915796fde4259d21b7c09d62b3a97_1_1_0_0__1",
+        "ggAe0OOpmM4_errorMessage": "Cannot add product to cart",
+        "ggAe0OOpmM4_label": "Añadir al carrito",
+        "ggAe0OOpmM4_outOfStockLabel": "Out of stock",
+        "ggAe0OOpmM4_successMessage": "Add product to cart successfully",
+        "ggAe0OOpmM4_unavailableLabel": "Unavailable",
+        "ggAe0OOpmM4_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggF7dmGmgSC_text": "<p><span style=\"color:#A3A3A3;\"><strong>Ahorra </strong></span><span style=\"color:#F90000;\"><strong>90 €</strong></span><strong> </strong><span style=\"color:#A3A3A3;\"><strong>en este artículo reacondicionado</strong></span></p>",
+        "ggIDa1p-ZIL_errorMessage": "Cannot add product to cart",
+        "ggIDa1p-ZIL_label": "Añadir al carrito",
+        "ggIDa1p-ZIL_outOfStockLabel": "Out of stock",
+        "ggIDa1p-ZIL_successMessage": "Add product to cart successfully",
+        "ggIDa1p-ZIL_unavailableLabel": "Unavailable",
+        "ggIDa1p-ZIL_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggYuJ-p_45M_text": "<p><span style=\"color:#A3A3A3;\"><strong>Ahorra</strong> </span><span style=\"color:#F90000;\"><strong>184 €</strong></span> <span style=\"color:#A3A3A3;\"><strong>en este artículo reacondicionado</strong></span></p>"
+      },
+      "type": "gp-section-642639924092208053"
+    },
+    "gp_section_642639924092273589": {
+      "settings": {
+        "checksum": "f7982a12a98fdece7777718b0da24bd1d925273f938ba169c3ef2dc470830428_1_1_0_0__1",
+        "ggTeHOkAenA_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/PC_1920x150_IT.jpg",
+        "ggTeHOkAenA_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/M_750x150_IT.jpg"
+      },
+      "type": "gp-section-642639924092273589"
+    },
+    "gp_section_642639924092339125": {
+      "settings": {
+        "checksum": "97e7b75f7dca4ddc838aa54456e95b26a93f8e34fbb98a2869bfd52df8c1e1a2_1_1_0_0__1",
+        "gg-SwJXz4bG_text": "<p>I prodotti ricondizionati da Ultenic sono coperti da una garanzia di un anno. È possibile contattare direttamente il nostro team professionale di assistenza post-vendita e il nostro team di ricerca e sviluppo. Support@ultenic.com</p>",
+        "ggGlK6_UE5b_text": "<p>Si tratta di macchine ricondizionate e certificate che sono state vendute da Ultenic e poi restituite. Ogni pezzo è stato pulito e ispezionato accuratamente, presenta segni minimi di usura ed è come nuovo per oltre il 90%.</p>",
+        "ggOqwMshpXf_text": "<p>Se non sei soddisfatto di ciò che ricevi, hai diritto a un cambio (o al rimborso entro 14 giorni, presentando la ricevuta della garanzia rinnovata). Qualora dovesse sorgere un problema con il tuo prodotto ricondizionato, potrai usufruire dello stesso servizio e della stessa assistenza di qualsiasi altro cliente.</p>",
+        "gged4BQMPW8_childItem_0": "<p><span style=\"color:#242424;\"><strong>Che cos’è un prodotto ricondizionato di Ultenic?</strong></span></p>",
+        "gged4BQMPW8_childItem_1": "<p>Cosa succede se non sono completamente soddisfatto del mio acquisto?</p>",
+        "gged4BQMPW8_childItem_2": "<p>A chi devo rivolgermi se ho qualche dubbio sul prodotto?</p>",
+        "gged4BQMPW8_childItem_3": "<p>Posso restituire il mio prodotto ricondizionato da Ultenic?</p>",
+        "gged4BQMPW8_childItem_4": "<p>Di quali servizi post-vendita posso usufruire quando acquisto un prodotto?</p>",
+        "ggnz0echCuY_text": "<p>Sì, la politica di restituzione entro 14 giorni si applica al dispositivo ricondizionato di Ultenic.</p>",
+        "ggunYToPXRJ_text": "<p>Contattaci all'indirizzo support@ultenic.com.</p>"
+      },
+      "type": "gp-section-642639924092339125"
+    },
+    "gp_section_642639924092404661": {
+      "settings": {
+        "checksum": "273ee12eb372fb617e25690771eaf3f2a36f04b237239051d0b76b28b5cd6197_1_1_0_0__1"
+      },
+      "type": "gp-section-642639924092404661"
+    },
+    "gp_section_642639924092470197": {
+      "settings": {
+        "checksum": "64d9d8cde00ff3106adfc8c035c6c9c5038e2e55b5dc9fe8c69f0949063411db_1_1_0_0__1",
+        "ggwt78jKD1t_text": "<span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\"><strong>Domande frequenti sui prodotti ricondizionati di Ultenic</strong></span>"
+      },
+      "type": "gp-section-642639924092470197"
+    },
+    "gp_section_642639924092535733": {
+      "settings": {
+        "checksum": "a9baeff6d664f6d77c26509136067a23c3e135120690906221c59aae26e5dac2_1_1_0_0__1",
+        "gg_Lyvh_w4o_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/fd229df487e6b30e3ba28439d65e83c7.jpg",
+        "gg_Lyvh_w4o_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/1-IT.jpg"
+      },
+      "type": "gp-section-642639924092535733"
+    },
+    "gp_section_642639924092601269": {
+      "settings": {
+        "checksum": "8dd411abc63a921cefffa8e67f8987a3e338d86e0f6485225b56019b5c15bbb6_1_1_0_0__1",
+        "gg0r-6kkXkl_srcSet_desktop_src": "https://placehold.co/2237x1678?text=Image",
+        "gg0r-6kkXkl_srcSet_mobile_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/M_c1c3b014-4d04-4610-be16-887a1ffebf70.jpg"
+      },
+      "type": "gp-section-642639924092601269"
+    },
+    "gp_section_642639924092666805": {
+      "settings": {
+        "checksum": "9405ba82aa2774b47ede3ee065b0f2ffeab8f3e13c6ee6dea5099cb9c1405195_1_1_0_0__1",
+        "ggzNC55Mq2X_text": "Acquista prodotti ricondizionati con certificazione Ultenic"
+      },
+      "type": "gp-section-642639924092666805"
+    },
+    "gp_section_642639924092732341": {
+      "settings": {
+        "checksum": "9710e0902ab3bad7fbbb8244d320da4d19c1861124e4800c858287681aa77682_1_1_0_0__1",
+        "ggDDaeWPuaB_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/8e3b77ae128e543ae2121152232308dc.jpg"
+      },
+      "type": "gp-section-642639924092732341"
+    },
+    "gp_section_642647570039964592": {
+      "settings": {
+        "checksum": "c78f6d38b749e2e9a446173de22a5550acdcbdfd0a8f56e9fe691138d09cb007_1_1_0_0__1",
+        "ggSIff2xDzx_srcSet_desktop_src": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/PC_ba1ba6df-4bfa-4b79-9c24-9b49f76e0659.jpg",
+        "section_preload": "true"
+      },
+      "type": "gp-section-642647570039964592"
+    }
+  },
+  "order": [
+    "gp_section_642647570039964592",
+    "gp_section_642639924092601269",
+    "gp_section_642639924092273589",
+    "gp_section_642639924092666805",
+    "gp_section_642639924092208053",
+    "gp_section_642639924092732341",
+    "gp_section_642639924092535733",
+    "gp_section_642639924092470197",
+    "gp_section_642639924092339125",
+    "gp_section_642639924092404661"
+  ]
+}

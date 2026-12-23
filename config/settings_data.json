@@ -95,18 +95,8 @@
           "coupon_after_checked_css": "color:#71a326;\nborder-color:#71a326;"
         }
       },
-      "2104245418471043333": {
-        "type": "shopify://apps/17track/blocks/app-embed/1519e068-e330-4e0b-92dd-0a3263bfceda",
-        "disabled": false,
-        "settings": {}
-      },
       "3795279179704589772": {
         "type": "shopify://apps/coupon-k-pop-up-discount-code/blocks/app-embeded/e0ade282-a9c0-4b1a-8e88-f1210052f348",
-        "disabled": false,
-        "settings": {}
-      },
-      "4388101675464981650": {
-        "type": "shopify://apps/kedra-shield/blocks/shield/ceea2cd7-3e8d-4c9f-bd14-570614cf0bb8",
         "disabled": false,
         "settings": {}
       },
@@ -132,6 +122,33 @@
       },
       "4015264832934714879": {
         "type": "shopify://apps/sendwill-email-popups/blocks/app/a5670cf8-5705-4b01-ad9e-447033feae26",
+        "disabled": false,
+        "settings": {}
+      },
+      "11809892702313333283": {
+        "type": "shopify://apps/firework-shoppable-video-ugc/blocks/firework-header/347a2e4c-f5cb-410d-8354-490d1e80558c",
+        "disabled": false,
+        "settings": {
+          "cookies_opt_in": "disabled"
+        }
+      },
+      "2542267821724622230": {
+        "type": "shopify://apps/paypal-payments-studio/blocks/paypal-drawer-cart/019df789-f519-7bce-9967-1ff928443aa9",
+        "disabled": false,
+        "settings": {}
+      },
+      "6463974994027631510": {
+        "type": "shopify://apps/paypal-payments-studio/blocks/paypal-sdk/019df789-f519-7bce-9967-1ff928443aa9",
+        "disabled": false,
+        "settings": {}
+      },
+      "18131037017812181619": {
+        "type": "shopify://apps/mailchimp-email-sms/blocks/mailchimp_for_shopify_script/e3b67dce-fd41-4b61-b3cf-961c12344cde",
+        "disabled": false,
+        "settings": {}
+      },
+      "14986560714151112628": {
+        "type": "shopify://apps/popspin/blocks/spin_wheel/062afb0e-1312-4d62-9f82-ead950c73e9a",
         "disabled": false,
         "settings": {}
       }

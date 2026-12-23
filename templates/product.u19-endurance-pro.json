@@ -1,0 +1,1190 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_DbyMng": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "klarna_on_site_messaging_app_block_eYGAqY": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "paypal_payments_studio_paypal_messaging_NAJXzJ": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-messaging/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "font_size": 14,
+            "letter_spacing": 0
+          }
+        },
+        "liquid_JkJiA7": {
+          "type": "liquid",
+          "disabled": true,
+          "settings": {
+            "liquid": "<div style=\"font-size: 32px; font-weight: bold; color: black; text-align: left; display: flex; align-items: center;\">  \n    <span> </span>  \n    <span id=\"product-price\">{{ product.price | money }}</span>  \n    {% if product.compare_at_price %}  \n        <span style=\"font-size: 24px; color: gray; text-decoration: line-through; margin-left: 10px;\">  \n            {{ product.compare_at_price | money }}  \n        </span>  \n    {% endif %}  \n</div>"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "separator": {
+          "type": "separator",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "icon": "none",
+            "icon_width": 20,
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "settings": {}
+        },
+        "text_UmETiW": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Prevendita, spedizione il 18 marzo.</p>"
+          }
+        },
+        "liquid_eR4YeW": {
+          "type": "liquid",
+          "name": "Code",
+          "disabled": true,
+          "settings": {
+            "liquid": "<div style=\"width: 380px; border: 1px solid #c30000; border-radius: 6px; overflow: hidden; font-family: 'Arial Black', Arial, sans-serif; box-sizing: border-box;\">\n  <!-- 顶部红色区域 -->\n  <div style=\"background-color: #c30000; padding: 12px; color: white; font-weight: bold; font-size: 16px; text-align: center; font-family: 'Arial Black', Arial, sans-serif;\">\nOfferta esclusiva. Solo sul sito ufficiale.​\n  </div>\n  \n  <!-- 主体内容区域 -->\n  <div style=\"display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background-color: white; font-family: 'Arial Black', Arial, sans-serif;\">\n    <div>\n\n<div style=\"font-size: 28px; font-weight: 900; color: #000; margin-bottom: 4px; font-family: 'Arial Black', Arial, sans-serif;\">145,99€</div>\n\n<div style=\"font-size: 14px; color: #444; display: flex; align-items: center; font-weight: normal; font-family: Arial, sans-serif;\">\n\n<span>Code:&nbsp;</span>\n\n<input id=\"couponCode\" type=\"text\" readonly value=\"U20PAUT\" style=\"font-size: 14px; border: none; background: none; width: 80px; font-weight: normal; cursor: pointer; color:#000; font-family: Arial, sans-serif;\" onclick=\"this.select();\">\n\n<button onclick=\"copyCode()\" style=\"border: none; background-color: #c30000; color: white; font-weight: bold; margin-left: 6px; padding: 4px 10px; border-radius: 4px; cursor: pointer; font-family: Arial, sans-serif;\">\n\nCOPY\n\n</button>\n\n</div>\n    </div>\n    <div>\n\n<img src=\"https://img.icons8.com/ios-filled/48/ffd700/coins.png\" alt=\"coins\" style=\"width: 48px; height: 48px;\">\n    </div>\n  </div>\n</div>\n\n<script>\n  function copyCode() {\n    const input = document.getElementById('couponCode');\n    input.select();\n    input.setSelectionRange(0, 99999);\n    try {\n\ndocument.execCommand('copy');\n\nalert('Copied：' + input.value);\n    } catch {\n\nalert('Failed');\n    }\n  }\n</script>"
+          }
+        },
+        "klip_coupons_klip_app_section_product_RzGYzP": {
+          "type": "shopify://apps/klip-coupons/blocks/klip-app-section-product/df38e221-ede4-4ad4-b47d-56524361a5be",
+          "settings": {
+            "margin_top": 10,
+            "margin_bottom": 10
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_style": "block",
+            "swatch_selector_style": "swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "paypal_payments_studio_paypal_product_button_DQB7zt": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-product-button/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "hide_button": false,
+            "button_color": "default",
+            "button_shape": "default",
+            "font_size": 14,
+            "letter_spacing": 0,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
+        "associated_products_VaCJ47": {
+          "type": "associated_products",
+          "settings": {
+            "title": "Spesso acquistati insieme",
+            "stack_products": false,
+            "products_count": 10,
+            "background": "",
+            "text_color": ""
+          }
+        },
+        "boostly_product_page_enhancer_benifit_boxes_AQAHaA": {
+          "type": "shopify://apps/boostly/blocks/benifit_boxes/340aca85-c061-4ab2-945c-2ce6536f27cc",
+          "settings": {
+            "first_benefit": "Consegna gratuita",
+            "first_benefit_icon": "truck",
+            "second_benefit": "Garanzia di 2 anno",
+            "second_benefit_icon": "star",
+            "third_benefit": "Assistenza 24/7",
+            "third_benefit_icon": "chat",
+            "fourth_benefit": "30 Giorni Garanzia di Rimborso",
+            "fourth_benefit_icon": "shield-check",
+            "background_color": "#f0f0f0",
+            "icon_color": "#ea0f30",
+            "text_color": "#333333",
+            "bold_text": true,
+            "text_size": "large",
+            "icon_size": 20
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "badges",
+        "judge_me_reviews_preview_badge_DbyMng",
+        "price",
+        "klarna_on_site_messaging_app_block_eYGAqY",
+        "paypal_payments_studio_paypal_messaging_NAJXzJ",
+        "liquid_JkJiA7",
+        "rating",
+        "separator",
+        "description",
+        "payment_terms",
+        "text_UmETiW",
+        "liquid_eR4YeW",
+        "klip_coupons_klip_app_section_product_RzGYzP",
+        "variant_picker",
+        "buy_buttons",
+        "paypal_payments_studio_paypal_product_button_DQB7zt",
+        "associated_products_VaCJ47",
+        "boostly_product_page_enhancer_benifit_boxes_AQAHaA"
+      ],
+      "settings": {
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_left",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "floating_dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "slideshow_yMw7Ax": {
+      "type": "slideshow",
+      "settings": {
+        "navigation_name": "",
+        "full_width": true,
+        "allow_transparent_header": true,
+        "show_initial_transition": false,
+        "image_size": "auto",
+        "controls_type": "dots",
+        "transition_type": "fade_with_text",
+        "autoplay": false,
+        "cycle_speed": 6,
+        "background": "#f2f2f2",
+        "background_gradient": ""
+      }
+    },
+    "navigation_tab_Bh8atX": {
+      "type": "navigation-tab",
+      "name": "Navigation tab",
+      "settings": {
+        "component_bg_color": "#253148",
+        "component_text_color": "#ffffff",
+        "button_bg_color": "#ffffff",
+        "button_text_color": "#575757",
+        "active_button_bg_color": "#d60000",
+        "active_button_text_color": "#ffffff"
+      }
+    },
+    "video_afAGXz": {
+      "type": "video",
+      "blocks": {
+        "play_ydJXtq": {
+          "type": "play",
+          "settings": {}
+        },
+        "heading_aWhgYg": {
+          "type": "heading",
+          "settings": {
+            "text": "Video",
+            "heading_tag": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "play_ydJXtq",
+        "heading_aWhgYg"
+      ],
+      "disabled": true,
+      "name": "Video",
+      "settings": {
+        "navigation_name": "Video",
+        "full_width": true,
+        "allow_transparent_header": false,
+        "autoplay": false,
+        "video_size": "auto",
+        "external_video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "poster": "shopify://shop_images/IT_281ffcc7-ccbb-4dc8-85ec-845230fe15d9.jpg",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_KYgUCT": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_YMTdq8": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "heading_c7K7tG": {
+          "type": "heading",
+          "settings": {
+            "text": "Dettagli del prodotto",
+            "heading_tag": "h1",
+            "text_color": "",
+            "gradient": ""
+          }
+        },
+        "richtext_7HPf8z": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_YMTdq8",
+        "heading_c7K7tG",
+        "richtext_7HPf8z"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "navigation_name": "Dettaglio",
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "start",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "media_with_text_Wym6ap": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_8qVRnw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/7ecc40279fd871bac0e0d11e210a632b_2aaaf16b-bf18-4e9a-a8d5-466bfb382f56.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "TECNOLOGIA DELLE BATTERIE DI DERIVAZIONE AUTOMOBILISTICA",
+            "content": "<p>Celle ad alta capacità per un'alimentazione stabile Potenza stabile Capacità maggiorata Lunga durata</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_GLpV7W": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fb2da0158c580cebd3995c6023120d09.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "FINO A 90 MINUTI DI AUTONOMIA",
+            "content": "<p>Tempo residuo visibile in ogni momento</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_mjbPRy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/750b8323b34204703590fb4f55536811.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "AUTONOMIA ADATTATA A OGNI TIPO DI PULIZIA",
+            "content": "<p>Adatta la potenza e l'autonomia a ogni ambiente. L'autonomia e la superficie coperta possono variare in base alla modalità, all'accessorio, al tipo di pavimento e alle condizioni d'uso.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_PJd4Py": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/9fe8a5ec09d34a6f3d34f394961e3edd_eb48e520-2f7e-48a4-b3ff-75f334ba04d9.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "65.000 Pa DI POTENZA DI ASPIRAZIONE",
+            "content": "<p>Aspira sia la polvere fine che i detriti più voluminosi.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_V9T8ed": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/e7919ad33d616087db7afd018e97c460.jpg",
+            "media_width": 45,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "DOPPIA BARRIERA HEPA PER UN'ARIA IN USCITA PIÙ PULITA",
+            "content": "<p>Aspira lo sporco. Restituisce un'aria più pura.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_nqwXH9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/b3a5cbeacb66efc16ebf864a36bf951f.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "SPAZZOLA ANTINODO",
+            "content": "<p>La spazzola a V e il pettine districante aiutano a evitare che i capelli si aggroviglino.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_8qVRnw",
+        "image_GLpV7W",
+        "image_mjbPRy",
+        "image_PJd4Py",
+        "image_V9T8ed",
+        "image_nqwXH9"
+      ],
+      "settings": {
+        "full_width": false,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
+    },
+    "media_with_text_p6q3F3": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_yi4g3F": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/65761a8c0917990d06b2eef9d138d221_3456d668-e417-43e4-a5d1-a65b459882ca.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "LUCE VERDE PER RIVELARE LA POLVERE NASCOSTA",
+            "content": "<p>Individua meglio lo sporco sotto i mobili e nelle zone scarsamente illuminate.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_NaD9NV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/325b3539993c1ecbd2430a17ba6a94b6.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "PULIZIA POTENTE, ATMOSFERA RILASSANTE",
+            "content": "<p>Progettata per pulire senza disturbare la tranquillità della casa.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_tbVEMy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/32036bdef23e1e040034492ed29a7680.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "DUE PULSANTI, DUE FUNZIONI",
+            "content": "<p>Comandi indipendenti per un utilizzo semplice e senza confusione.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_rW6AcV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5eb076ef6489336c6a99e3e532c17317.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "ALTEZZA REGOLABILE, COMFORT OTTIMALE",
+            "content": "<p>Il tubo telescopico si adatta a utenti di diverse altezze.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_yi4g3F",
+        "image_NaD9NV",
+        "image_tbVEMy",
+        "image_rW6AcV"
+      ],
+      "settings": {
+        "full_width": false,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
+    },
+    "media_with_text_MpXECW": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_cEfdmA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/e797d8ebb97fcd1f2b5f106efef2b607.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "SPINGITI OLTRE, VIAGGIA IN TOTALE LIBERTÀ",
+            "content": "<p>Scivola sotto i mobili e si infila facilmente negli angoli.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_cEfdmA"
+      ],
+      "settings": {
+        "full_width": false,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
+    },
+    "media_with_text_EjRBVq": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_mmj6zf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2de54043e0f8c0a15adcfaf10dda8680.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "TUBO RINFORZATO, MAGGIORE STABILITÀ IN POSIZIONE VERTICALE",
+            "content": "<p>Interrompi la pulizia quando vuoi, senza dover appoggiare l'apparecchio alla parete</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_mmj6zf"
+      ],
+      "settings": {
+        "full_width": false,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
+    },
+    "media_with_text_WrdtLd": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_8RxH9U": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/M_bd01d47b-f402-49b9-8997-6ff9a8d273c3.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "MANUTENZIONE RAPIDA E SENZA COMPLICAZIONI",
+            "content": "<p>Svuota il serbatoio con una semplice pressione e lava i componenti</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_8RxH9U"
+      ],
+      "settings": {
+        "full_width": false,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
+    },
+    "media_with_text_btVNVF": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_qkfUXz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/fa9a87751860add248650b5150ecd5c8_967c597e-89c2-4541-95c1-7ca0f0613971.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "SCHERMO INTELLIGENTE, INFORMAZIONI A COLPO D'OCCHIO",
+            "content": "<p>Controlla la modalità operativa, lo stato della batteria e gli avvisi di manutenzione.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_Ptmn3C": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ad4efff62e7bbbffbca841f858c9982d.jpg",
+            "media_width": 40,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "RICARICA E CONSERVAZIONE SU UN UNICO SUPPORTO",
+            "content": "<p>Appendi il dispositivo e la ricarica si avvia automaticamente. Non c'è bisogno di collegare e scollegare un cavo ogni volta.</p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        },
+        "image_4DdCrY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/b04a70ae01f04036e17b97cf0b12c47c_4ec05312-fe2b-414c-a72d-735f17da485a.jpg",
+            "media_width": 40,
+            "media_position": "end",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "CONTENUTO DELLA CONFEZIONE",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "background": "#f0f0f0",
+            "background_gradient": "",
+            "text_color": "#1a1a1a",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_qkfUXz",
+        "image_Ptmn3C",
+        "image_4DdCrY"
+      ],
+      "settings": {
+        "full_width": false,
+        "alternate_media_position": false,
+        "spacing": "small"
+      }
+    },
+    "specification_table_3U8ke9": {
+      "type": "specification-table",
+      "blocks": {
+        "row_QF4Peq": {
+          "type": "row",
+          "settings": {
+            "heading": "Marchio",
+            "value": "<p>Ultenic</p>"
+          }
+        },
+        "row_FfpqaL": {
+          "type": "row",
+          "settings": {
+            "heading": "Modello",
+            "value": "<p>Ultenic U19 Endurance Pro &nbsp;Aspirapolvere Senza Fili</p>"
+          }
+        },
+        "row_hkJgR4": {
+          "type": "row",
+          "settings": {
+            "heading": "Colore",
+            "value": "<p>Nero e turchese</p>"
+          }
+        },
+        "row_GimJPf": {
+          "type": "row",
+          "settings": {
+            "heading": "Dimensioni prodotto",
+            "value": "<p>36.5 x 13 x 116 cm</p>"
+          }
+        },
+        "row_Egijdt": {
+          "type": "row",
+          "settings": {
+            "heading": "Tensione per il lavoro",
+            "value": "<p>25.2Volts</p>"
+          }
+        },
+        "row_nimME6": {
+          "type": "row",
+          "settings": {
+            "heading": "Autonomia",
+            "value": "<p>90 min</p>"
+          }
+        },
+        "row_jgiKiD": {
+          "type": "row",
+          "settings": {
+            "heading": "Peso articolo",
+            "value": "<p>3,34 Kilograms</p>"
+          }
+        }
+      },
+      "block_order": [
+        "row_QF4Peq",
+        "row_FfpqaL",
+        "row_hkJgR4",
+        "row_GimJPf",
+        "row_Egijdt",
+        "row_nimME6",
+        "row_jgiKiD"
+      ],
+      "settings": {
+        "navigation_name": "",
+        "full_width": true,
+        "subheading": "",
+        "title": "Specifiche prodotto",
+        "content": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "start",
+        "max_rows": 100,
+        "view_all_text": "View all",
+        "view_less_text": "View less",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "chart_background": "",
+        "chart_text_color": "",
+        "chart_true_false_color": ""
+      }
+    },
+    "comparison_table_UmNnYC": {
+      "type": "comparison-table",
+      "blocks": {
+        "headings_ManzrC": {
+          "type": "headings",
+          "settings": {
+            "heading_1": "Potenza di aspirazione",
+            "heading_2": "Autonomia",
+            "heading_3": "Livello di rumore",
+            "heading_4": "Tempo di caricamento",
+            "heading_5": "Tensione della batteria",
+            "heading_6": "Capacità del contenitore della polvere",
+            "heading_7": "Peso del dispositivo",
+            "heading_8": "Sistema di filtrazione",
+            "heading_9": "Tipo di spazzola per pavimenti",
+            "heading_10": "Caricabatterie da parete",
+            "heading_11": "Flessibile",
+            "heading_12": "Autoportante",
+            "heading_13": "",
+            "heading_14": "",
+            "heading_15": "",
+            "heading_16": "",
+            "heading_17": "",
+            "heading_18": "",
+            "heading_19": "",
+            "heading_20": ""
+          }
+        },
+        "values_NtBHH6": {
+          "type": "values",
+          "settings": {
+            "product": "ultenic-u19-endurance-pro-aspirapolvere-senza-fili",
+            "value_1": "<p>65K Pa</p>",
+            "value_2": "<p>90 Min</p>",
+            "value_3": "<p>60 dB</p>",
+            "value_4": "<p>5-6 h</p>",
+            "value_5": "<p>7*4000 mAh</p>",
+            "value_6": "<p>1,6 L</p>",
+            "value_7": "<p>3,4 kg</p>",
+            "value_8": "<p>Filtrazione a 7 stadi</p>",
+            "value_9": "<p>Spazzola a rullo a forma di V (strisce con setole flessibili/rigide)</p>",
+            "value_10": "<p>✔️</p>",
+            "value_11": "<p>/</p>",
+            "value_12": "<p>✔️</p>",
+            "value_13": "",
+            "value_14": "",
+            "value_15": "",
+            "value_16": "",
+            "value_17": "",
+            "value_18": "",
+            "value_19": "",
+            "value_20": "",
+            "view_button_background": "",
+            "view_button_text_color": ""
+          }
+        },
+        "values_ChbdaN": {
+          "type": "values",
+          "settings": {
+            "product": "ultenic-u18-powerpro-aspirapolvere-senza-fili",
+            "value_1": "<p>55 K Pa</p>",
+            "value_2": "<p>80 min</p>",
+            "value_3": "<p>65 dB</p>",
+            "value_4": "<p>4-5 h</p>",
+            "value_5": "<p>2500 mAh * 8</p>",
+            "value_6": "<p>1 L</p>",
+            "value_7": "<p>3,34 kg</p>",
+            "value_8": "<p>Filtrazione a 6 stadi</p>",
+            "value_9": "<p>Spazzola a rullo a forma di V (setole morbide e rigide)</p>",
+            "value_10": "<p>✔️</p>",
+            "value_11": "<p>✔️</p>",
+            "value_12": "<p>✔️</p>",
+            "value_13": "",
+            "value_14": "",
+            "value_15": "",
+            "value_16": "",
+            "value_17": "",
+            "value_18": "",
+            "value_19": "",
+            "value_20": "",
+            "view_button_background": "",
+            "view_button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "headings_ManzrC",
+        "values_NtBHH6",
+        "values_ChbdaN"
+      ],
+      "name": "Comparison table",
+      "settings": {
+        "navigation_name": "Confronto",
+        "full_width": true,
+        "subheading": "Confronto",
+        "title": "Confronto",
+        "content": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "start",
+        "max_rows": 5,
+        "view_all_text": "View all",
+        "view_less_text": "View less",
+        "view_product": "View",
+        "show_product_info": true,
+        "show_product_image": true,
+        "show_product_swatch": true,
+        "viewing_product": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "chart_background": "",
+        "chart_text_color": "",
+        "chart_true_false_color": ""
+      }
+    },
+    "multi_column_PrVy8x": {
+      "type": "multi-column",
+      "blocks": {
+        "item_G7gBTc": {
+          "type": "item",
+          "settings": {
+            "show_controls": false,
+            "column_size": "3",
+            "title": "Assistenza professionale",
+            "heading_tag": "h4",
+            "content": "<p><strong>Manuale multilingue</strong></p><p>Istruzioni dettagliate del prodotto</p><p><strong>SERVIZIO DI QUALITÀ</strong></p><p>Ultenic vous offre une garantie produit de 2 ans et un service après-vente local en Italy sans aucun souci * Le magasin phare assure l'achat de pièces détachées, n'hésitez pas à nous contacter si besoin. SAV local (service-it@ultenic.com)</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_AVDFmH": {
+          "type": "item",
+          "settings": {
+            "show_controls": false,
+            "column_size": "3",
+            "title": "Caratteristica speciale",
+            "heading_tag": "h4",
+            "content": "<p>Unità principale<em>U19 Endurance Pro</em><br/>Unità principale ×1<br/>Batteria ×1<br/>Tubo telescopico ×1<br/>Spazzola per pavimenti con luce verde ×1<br/>Adattatore di alimentazione ×1<br/>Supporto a parete con funzione di ricarica ×1<br/>Bocchetta lunga e piatta ×1<br/>Manuale d'uso multilingue (IT) ×1<br/>Spazzola per la pulizia ×1<br/>Filtro HEPA ×2</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_eJFxpk": {
+          "type": "item",
+          "settings": {
+            "show_controls": false,
+            "column_size": "3",
+            "title": "Manuale d'uso",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/U18_powerpro_manual.pdf?v=1770455066",
+            "link_text": "Scaricamento",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "item_G7gBTc",
+        "item_AVDFmH",
+        "item_eJFxpk"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "gap": "medium",
+        "text_alignment": "start",
+        "subheading": "",
+        "title": "Parametro",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "featured_collection_xfjwV6": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "navigation_name": "",
+        "collection": "u20-accessori",
+        "products": [],
+        "full_width": true,
+        "stack_products": false,
+        "show_progress_bar": true,
+        "products_count": 50,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 5,
+        "subheading": "",
+        "title": "Spesso acquistati insieme",
+        "content": "",
+        "link_url": "",
+        "link_text": "View all",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "product_card_background": "",
+        "product_card_text_color": ""
+      }
+    },
+    "faq_6iTcFP": {
+      "type": "faq",
+      "blocks": {
+        "item_gdkFcp": {
+          "type": "item",
+          "settings": {
+            "title": "L'Ultenic U19 Endurance Pro è in grado di coprire una superficie di 300 m² con una sola ricarica?",
+            "content": "<p>Sì. Con un'autonomia massima fino a 90 minuti, l'U19 Endurance Pro consente di pulire facilmente fino a 300 m² con una sola ricarica, a seconda della modalità di aspirazione utilizzata.</p>"
+          }
+        },
+        "item_Ew3JYd": {
+          "type": "item",
+          "settings": {
+            "title": "L'Ultenic U19 Endurance Pro rischia di far aggrovigliare capelli e peli?",
+            "content": "<p>No. Grazie alla struttura a pettine integrata, peli e capelli vengono automaticamente districati e separati durante l'aspirazione, evitando così che si avvolgano attorno alla spazzola rotante.</p>"
+          }
+        },
+        "item_biGjL3": {
+          "type": "item",
+          "settings": {
+            "title": "Posso fissare l'Ultenic U19 Endurance Pro alla parete per riporlo?",
+            "content": "<p>Sì, è dotato di un pratico supporto a parete che ne facilita la sistemazione e consente di ricaricarlo senza creare ingombro.</p>"
+          }
+        },
+        "item_3NbzAU": {
+          "type": "item",
+          "settings": {
+            "title": "Sono previste tasse o costi aggiuntivi al momento della conferma dell'ordine?",
+            "content": "<p>&nbsp;No. Le tasse sono già incluse nel prezzo del prodotto; non è richiesto alcun costo aggiuntivo. Inoltre, la spedizione è gratuita per tutti gli articoli.</p>"
+          }
+        },
+        "item_6JxEnr": {
+          "type": "item",
+          "settings": {
+            "title": "Quanto tempo richiede la consegna?",
+            "content": "<p>I tempi di consegna variano a seconda delle regioni. Per i dispositivi completi, sono necessari dai 3 ai 7 giorni. Per gli accessori, i tempi variano dai 5 ai 14 giorni, a seconda della regione di spedizione.</p>"
+          }
+        },
+        "item_jQkyCt": {
+          "type": "item",
+          "settings": {
+            "title": "Posso annullare il mio ordine?",
+            "content": "<p>Sì, è possibile annullare l'ordine gratuitamente prima della spedizione. Si prega di contattare tempestivamente il servizio clienti. Una volta ricevuto il pacco, potrebbero essere applicati dei costi parziali, qualora non vi siano difetti di qualità.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_gdkFcp",
+        "item_Ew3JYd",
+        "item_biGjL3",
+        "item_3NbzAU",
+        "item_6JxEnr",
+        "item_jQkyCt"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "navigation_name": "",
+        "full_width": true,
+        "subheading": "",
+        "title": "FAQ",
+        "content": "<p>Use this text to share information about your product or shipping policies.</p>",
+        "team_avatar_width": 160,
+        "support_hours": "Our customer support is available Monday to Friday: 8am-8:30pm.",
+        "answer_time": "Average answer time: 24h",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "1743664729bc39fa90": {
+      "type": "apps",
+      "blocks": {
+        "ryviu_reviews_qa_ryviu_product_reviews_LxWBEz": {
+          "type": "shopify://apps/ryviu-product-reviews/blocks/ryviu-product-reviews/807ad6ed-1a6a-4559-abea-ed062858d9da",
+          "disabled": true,
+          "settings": {
+            "product": "ultenic-u20-aspirapolvere-senza-fili",
+            "r_wapper": "",
+            "r_max_width": 1920,
+            "r_padding_block": 0,
+            "layout": "",
+            "layout_tablet": "",
+            "layout_mobile": "",
+            "one_col_on_mobile": false,
+            "hide_write_review_from": false,
+            "hide_title_image_form": false
+          }
+        },
+        "judge_me_reviews_review_widget_AweBPX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "ryviu_reviews_qa_ryviu_product_reviews_LxWBEz",
+        "judge_me_reviews_review_widget_AweBPX"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_yMw7Ax",
+    "navigation_tab_Bh8atX",
+    "video_afAGXz",
+    "rich_text_KYgUCT",
+    "media_with_text_Wym6ap",
+    "media_with_text_p6q3F3",
+    "media_with_text_MpXECW",
+    "media_with_text_EjRBVq",
+    "media_with_text_WrdtLd",
+    "media_with_text_btVNVF",
+    "specification_table_3U8ke9",
+    "comparison_table_UmNnYC",
+    "multi_column_PrVy8x",
+    "featured_collection_xfjwV6",
+    "faq_6iTcFP",
+    "1743664729bc39fa90"
+  ]
+}

@@ -42,6 +42,23 @@
             "show_taxes_notice": false
           }
         },
+        "klarna_on_site_messaging_app_block_XGHQJi": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "default",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "paypal_payments_studio_paypal_messaging_cPXD4c": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-messaging/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "font_size": 14,
+            "letter_spacing": 0
+          }
+        },
         "liquid_wwX9ar": {
           "type": "liquid",
           "disabled": true,
@@ -109,6 +126,18 @@
             "payment_button_text_color": ""
           }
         },
+        "paypal_payments_studio_paypal_product_button_LFbGaQ": {
+          "type": "shopify://apps/paypal-payments-studio/blocks/paypal-product-button/019df789-f519-7bce-9967-1ff928443aa9",
+          "settings": {
+            "hide_button": false,
+            "button_color": "default",
+            "button_shape": "default",
+            "font_size": 14,
+            "letter_spacing": 0,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
         "associated_products_Tr3AzC": {
           "type": "associated_products",
           "settings": {
@@ -146,6 +175,8 @@
         "text_aMFqMA",
         "judge_me_reviews_preview_badge_WHkrFJ",
         "price_8CPnxk",
+        "klarna_on_site_messaging_app_block_XGHQJi",
+        "paypal_payments_studio_paypal_messaging_cPXD4c",
         "liquid_wwX9ar",
         "payment_terms",
         "separator",
@@ -155,6 +186,7 @@
         "liquid_U74bFz",
         "klip_coupons_klip_app_section_product_prBrdW",
         "buy_buttons",
+        "paypal_payments_studio_paypal_product_button_LFbGaQ",
         "associated_products_Tr3AzC",
         "boostly_product_page_enhancer_benifit_boxes_XqtRnp"
       ],
@@ -1110,7 +1142,7 @@
             "title": "Manuale d'uso",
             "heading_tag": "h4",
             "content": "",
-            "link_url": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/IT_MX50.pdf?v=1776757699",
+            "link_url": "https://cdn.shopify.com/s/files/1/0526/2996/2938/files/mx50-it.pdf?v=1779093569",
             "link_text": "Scaricamento",
             "link_style": "link"
           }
@@ -1423,6 +1455,9 @@
             "r_wapper": "",
             "r_max_width": 1920,
             "r_padding_block": 0,
+            "layout": "",
+            "layout_tablet": "",
+            "layout_mobile": "",
             "one_col_on_mobile": false,
             "hide_write_review_from": false,
             "hide_title_image_form": false
