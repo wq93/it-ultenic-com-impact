@@ -21,6 +21,11 @@
       --product-gallery-media-list-gap: calc(var(--grid-gutter) / 2);
     }
 
+    #shopify-section-{{ section.id }} .product-gallery {
+      position: sticky;
+      top: calc(var(--sticky-area-height) + 20px);
+    }
+
     {%- if section.settings.desktop_media_layout == 'grid_highlight' -%}
       #shopify-section-{{ section.id }} .product-gallery__media-list > :not([hidden]) {
         grid-column: span 2;
